@@ -1,0 +1,25 @@
+﻿Columna,Descripcion
+base,Combinada (caso base)
+wv100,Solo value
+wv0,Solo momentum
+universe_ew,Cartera de control (pesos iguales)
+wv25,25% Value / 75% Momentum
+wv75,75% Value / 25% Momentum
+bm_only,Value solo con BE/ME
+ev_only,Value solo con EBITDA/EV
+top10,Top 10%
+top30,Top 30%
+invvol,Pesos por inversa de volatilidad
+since_first,Universo desde la primera entrada
+lag0,Ejecucion el mismo dia
+cost0,Sin costos
+cost25,Costo 25 pb
+semi,Rebalanceo semestral
+annual,Rebalanceo anual
+monthly,"Mensual: fundamentals trimestrales, precio de Value actualizado"
+monthly_frozen,Mensual: Value totalmente congelado entre trimestres
+rank,Pesos por posicion en el ranking
+score,Pesos por score sobre el corte
+no_sector_cap,Sin tope por sector
+fin_ex,Financieras SIN EBITDA/EV (solo BE/ME)
+TasaLibreRiesgo,"Tasa del Tesoro de EE.UU. a 3 meses del cierre del mes anterior, proporcional a los dias del mes (FRED, DGS3MO)"

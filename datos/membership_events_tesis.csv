@@ -1,0 +1,2136 @@
+RIC,Name,EventDate,EventType,Source
+A.N,Agilent,2000-06-05,JOIN,leavers_joiners
+AA.N,Alcoa Corp,2016-11-01,JOIN,leavers_joiners
+AA.N,Alcoa Corp,2016-11-02,LEAVE,leavers_joiners
+AABA.OQ^J19,Altaba,1999-12-08,JOIN,leavers_joiners
+AABA.OQ^J19,Altaba,2017-06-19,LEAVE,leavers_joiners
+AAL.N^B97,Aon Grp,1994-12-31,JOIN,initial_snapshot_rollback
+AAL.N^B97,Aon Grp,1997-01-14,LEAVE,leavers_joiners
+AAL.OQ,American Airline,2015-03-23,JOIN,leavers_joiners
+AAL.OQ,American Airline,2024-09-23,LEAVE,leavers_joiners
+AAP.N,Advance Auto,2015-07-09,JOIN,leavers_joiners
+AAP.N,Advance Auto,2023-08-25,LEAVE,leavers_joiners
+AAPL.OQ,Apple Inc,1994-12-31,JOIN,initial_snapshot_rollback
+ABBV.N,AbbVie,2013-01-02,JOIN,leavers_joiners
+ABI.N^K08,Applied Biosyst,1999-05-06,JOIN,leavers_joiners
+ABI.N^K08,Applied Biosyst,2008-11-24,LEAVE,leavers_joiners
+ABK.N^K10,Octave Specialty,2000-12-11,JOIN,leavers_joiners
+ABK.N^K10,Octave Specialty,2008-06-11,LEAVE,leavers_joiners
+ABMD.OQ^L22,Abiomed,2018-05-31,JOIN,leavers_joiners
+ABMD.OQ^L22,Abiomed,2022-12-22,LEAVE,leavers_joiners
+ABNB.OQ,Airbnb,2023-09-18,JOIN,leavers_joiners
+ABS.N^F06,Albertson,1994-12-31,JOIN,initial_snapshot_rollback
+ABS.N^F06,Albertson,2006-06-02,LEAVE,leavers_joiners
+ABT.N,Abbott Laboratories,1994-12-31,JOIN,initial_snapshot_rollback
+ACAS.OQ^A17,Acas US,2007-07-09,JOIN,leavers_joiners
+ACAS.OQ^A17,Acas US,2009-03-04,LEAVE,leavers_joiners
+ACGL.OQ,Arch Capital Grp,2022-11-01,JOIN,leavers_joiners
+ACN.N,Accenture,2011-07-06,JOIN,leavers_joiners
+ACS.N^B10,Affiliated Comp,2004-04-02,JOIN,leavers_joiners
+ACS.N^B10,Affiliated Comp,2010-02-08,LEAVE,leavers_joiners
+ACV.N^K06,Alberto Culver,1994-12-31,JOIN,initial_snapshot_rollback
+ACV.N^K06,Alberto Culver,2006-11-17,LEAVE,leavers_joiners
+ADBE.OQ,Adobe,1997-05-06,JOIN,leavers_joiners
+ADCT.OQ^L10,CommScope (US),1999-08-02,JOIN,leavers_joiners
+ADCT.OQ^L10,CommScope (US),2007-07-02,LEAVE,leavers_joiners
+ADI.OQ,Analog Devices,1999-10-11,JOIN,leavers_joiners
+ADM.N,Archer-Daniels-Midland Co,1994-12-31,JOIN,initial_snapshot_rollback
+ADNT.N,Adient,2016-10-31,JOIN,leavers_joiners
+ADNT.N,Adient,2016-11-01,LEAVE,leavers_joiners
+ADP.OQ,Automatic Data Processing Inc,1994-12-31,JOIN,initial_snapshot_rollback
+ADPT.OQ^H10,Steel Excel,1999-10-01,JOIN,leavers_joiners
+ADPT.OQ^H10,Steel Excel,2001-05-14,LEAVE,leavers_joiners
+ADSK.OQ,"Autodesk, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+ADT.N^E16,ADT Security,2012-10-01,JOIN,leavers_joiners
+ADT.N^E16,ADT Security,2016-05-03,LEAVE,leavers_joiners
+AEE.N,Ameren,1998-01-02,JOIN,leavers_joiners
+AEP.OQ,American Electric Power Company Inc,1994-12-31,JOIN,initial_snapshot_rollback
+AES.N,AES Corp,1998-10-02,JOIN,leavers_joiners
+AET.N^K18,Aetna,1994-12-31,JOIN,initial_snapshot_rollback
+AET.N^K18,Aetna,2000-12-14,LEAVE,leavers_joiners
+AET.N^K18,Aetna,2000-12-18,JOIN,leavers_joiners
+AET.N^K18,Aetna,2018-12-03,LEAVE,leavers_joiners
+AET_w.N^L00,Aetna,2000-12-14,JOIN,leavers_joiners
+AET_w.N^L00,Aetna,2000-12-18,LEAVE,leavers_joiners
+AFL.N,Aflac,1999-05-28,JOIN,leavers_joiners
+AFS.N^L00,Associates First,1998-04-08,JOIN,leavers_joiners
+AFS.N^L00,Associates First,2000-12-04,LEAVE,leavers_joiners
+AGC.N^H01,Corebridge Life,1994-12-31,JOIN,initial_snapshot_rollback
+AGC.N^H01,Corebridge Life,2001-08-30,LEAVE,leavers_joiners
+AGN.N^C15,Allerg,1994-12-31,JOIN,initial_snapshot_rollback
+AGN.N^C15,Allerg,2015-03-23,LEAVE,leavers_joiners
+AGN.N^E20,Allergan,1999-04-12,JOIN,leavers_joiners
+AGN.N^E20,Allergan,2020-05-12,LEAVE,leavers_joiners
+AHM.N^J98,HF Ahmanson Co,1994-12-31,JOIN,initial_snapshot_rollback
+AHM.N^J98,HF Ahmanson Co,1998-10-02,LEAVE,leavers_joiners
+AIG.N,"American International Group, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+AIRC.N^F24,Apartment Income,2020-12-15,JOIN,leavers_joiners
+AIRC.N^F24,Apartment Income,2020-12-21,LEAVE,leavers_joiners
+AIT.N^J99,AT&T Teleholding,1994-12-31,JOIN,initial_snapshot_rollback
+AIT.N^J99,AT&T Teleholding,1999-10-12,LEAVE,leavers_joiners
+AIV.N,Aimco,2003-03-14,JOIN,leavers_joiners
+AIV.N,Aimco,2020-12-21,LEAVE,leavers_joiners
+AIZ.N,Assurant,2007-04-10,JOIN,leavers_joiners
+AJG.N,Arthur J. Gallag,2016-05-31,JOIN,leavers_joiners
+AKAM.OQ,Akamai Tech,2007-07-12,JOIN,leavers_joiners
+AKS.N^C20,Cleveland-Clif,2008-07-01,JOIN,leavers_joiners
+AKS.N^C20,Cleveland-Clif,2011-12-19,LEAVE,leavers_joiners
+AL.N^K07,Alcan,1994-12-31,JOIN,initial_snapshot_rollback
+AL.N^K07,Alcan,2002-07-22,LEAVE,leavers_joiners
+ALB.N,Albemarle,2016-07-01,JOIN,leavers_joiners
+ALGN.OQ,Align Technology,2017-06-19,JOIN,leavers_joiners
+ALK.N,Alaska Air Group,2016-05-13,JOIN,leavers_joiners
+ALK.N,Alaska Air Group,2023-12-18,LEAVE,leavers_joiners
+ALL.N,Allstate,1995-07-13,JOIN,leavers_joiners
+ALLE.N,Allegion,2013-12-02,JOIN,leavers_joiners
+ALT.N^K99,ATI,1996-08-16,JOIN,leavers_joiners
+ALT.N^K99,ATI,1999-11-30,LEAVE,leavers_joiners
+ALTR.OQ^L15,Altera,2000-04-18,JOIN,leavers_joiners
+ALTR.OQ^L15,Altera,2015-12-29,LEAVE,leavers_joiners
+ALXN.OQ^G21,Alexion Pharmas,2012-05-25,JOIN,leavers_joiners
+ALXN.OQ^G21,Alexion Pharmas,2021-07-21,LEAVE,leavers_joiners
+AM.N^H13,Amercn Greetin,1996-07-01,JOIN,leavers_joiners
+AM.N^H13,Amercn Greetin,2004-05-03,LEAVE,leavers_joiners
+AMAT.OQ,Applied,1995-03-16,JOIN,leavers_joiners
+AMCC.OQ^A17,App Micro Crts,2001-01-02,JOIN,leavers_joiners
+AMCC.OQ^A17,App Micro Crts,2006-05-18,LEAVE,leavers_joiners
+AMCR.N,Amcor PLC,1994-12-31,JOIN,initial_snapshot_rollback
+AMCR.N,Amcr,2014-12-05,LEAVE,leavers_joiners
+AMCR.N,Amcr,2019-06-07,JOIN,leavers_joiners
+AMD.OQ,"Advanced Micro Devices, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+AMD.OQ,AMD,2013-09-23,LEAVE,leavers_joiners
+AMD.OQ,AMD,2017-03-20,JOIN,leavers_joiners
+AME.N,Ametek,2013-09-23,JOIN,leavers_joiners
+AMG.N,Affiliated Mngrs,2014-07-01,JOIN,leavers_joiners
+AMG.N,Affiliated Mngrs,2019-12-23,LEAVE,leavers_joiners
+AMGN.OQ,Amgen Inc,1994-12-31,JOIN,initial_snapshot_rollback
+AMH.A^J97,Amdahl Corp,1994-12-31,JOIN,initial_snapshot_rollback
+AMH.A^J97,Amdahl Corp,1997-09-15,LEAVE,leavers_joiners
+AMP.N,Ameriprise Fin,2005-10-03,JOIN,leavers_joiners
+AMP.N^D99,TE corp,1994-12-31,JOIN,initial_snapshot_rollback
+AMP.N^D99,TE corp,1999-04-05,LEAVE,leavers_joiners
+AMR.N^A12,American Airline,1994-12-31,JOIN,initial_snapshot_rollback
+AMR.N^A12,American Airline,2003-03-14,LEAVE,leavers_joiners
+AMT.N,American Tower,2007-11-19,JOIN,leavers_joiners
+AMTM.N,Amentum Hldgs,2024-09-30,JOIN,leavers_joiners
+AMTM.N,Amentum Hldgs,2024-12-23,LEAVE,leavers_joiners
+AMZN.OQ,Amazon.com,2005-11-21,JOIN,leavers_joiners
+AM^H13,Amercn Greetin,1994-12-31,JOIN,initial_snapshot_rollback
+AM^H13,Amercn Greetin,1996-07-01,LEAVE,leavers_joiners
+AN.N,AutoNation,2003-02-24,JOIN,leavers_joiners
+AN.N,AutoNation,2017-08-08,LEAVE,leavers_joiners
+AN.N^L98,BP Nrth Amrc,1994-12-31,JOIN,initial_snapshot_rollback
+AN.N^L98,BP Nrth Amrc,1999-01-04,LEAVE,leavers_joiners
+ANDV.N^J18,Andeavor US,2007-09-27,JOIN,leavers_joiners
+ANDV.N^J18,Andeavor US,2018-10-01,LEAVE,leavers_joiners
+ANDW.OQ^A08,CommScope LLC,1994-12-31,JOIN,initial_snapshot_rollback
+ANDW.OQ^A08,CommScope LLC,2006-10-02,LEAVE,leavers_joiners
+ANET.N,Arista Networks,2018-08-28,JOIN,leavers_joiners
+ANF.N,Abercrombie,2007-03-29,JOIN,leavers_joiners
+ANF.N,Abercrombie,2013-12-23,LEAVE,leavers_joiners
+ANR.N^G15,Alpha Natural,2011-06-02,JOIN,leavers_joiners
+ANR.N^G15,Alpha Natural,2012-10-02,LEAVE,leavers_joiners
+ANSS.OQ^G25,Ansys Inc,2017-06-19,JOIN,leavers_joiners
+ANSS.OQ^G25,Ansys Inc,2025-07-18,LEAVE,leavers_joiners
+ANV.N^D99,Aeroquip-Vickers,1994-12-31,JOIN,initial_snapshot_rollback
+ANV.N^D99,Aeroquip-Vickers,1999-04-12,LEAVE,leavers_joiners
+AON.N,Aon,1996-04-23,JOIN,leavers_joiners
+AOS.N,A O Smith,2017-07-26,JOIN,leavers_joiners
+APA.OQ,APA US,1997-07-25,JOIN,leavers_joiners
+APC.N^H19,Anadarko Petrol,1997-07-25,JOIN,leavers_joiners
+APC.N^H19,Anadarko Petrol,2019-08-09,LEAVE,leavers_joiners
+APCC.OQ^B07,SE IT,2000-06-01,JOIN,leavers_joiners
+APCC.OQ^B07,SE IT,2007-02-15,LEAVE,leavers_joiners
+APD.N,"Air Products and Chemicals, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+APH.N,Amphenol,2008-09-30,JOIN,leavers_joiners
+APO.N,Apollo Global,2024-12-23,JOIN,leavers_joiners
+APOL.OQ^B17,Apollo Edu Grp,2002-05-15,JOIN,leavers_joiners
+APOL.OQ^B17,Apollo Edu Grp,2013-07-01,LEAVE,leavers_joiners
+APP.OQ,Applovin,2025-09-22,JOIN,leavers_joiners
+APTV.N,APTIV,2012-12-24,JOIN,leavers_joiners
+AR.N^K99,ASARCO,1994-12-31,JOIN,initial_snapshot_rollback
+AR.N^K99,ASARCO,1999-10-27,LEAVE,leavers_joiners
+ARC.N^D00,Atlantic Richfld,1994-12-31,JOIN,initial_snapshot_rollback
+ARC.N^D00,Atlantic Richfld,2000-04-18,LEAVE,leavers_joiners
+ARE.N,Alexandria Rl EE,2017-03-20,JOIN,leavers_joiners
+ARES.N,Ares Management,2025-12-11,JOIN,leavers_joiners
+ARG.N^E16,Airgas,2009-09-09,JOIN,leavers_joiners
+ARG.N^E16,Airgas,2016-05-23,LEAVE,leavers_joiners
+AS.N^I99,Armco,1994-12-31,JOIN,initial_snapshot_rollback
+AS.N^I99,Armco,1998-11-24,LEAVE,leavers_joiners
+ASC.N^F99,American Stores,1994-12-31,JOIN,initial_snapshot_rollback
+ASC.N^F99,American Stores,1999-06-24,LEAVE,leavers_joiners
+ASH.N,Ashland,1994-12-31,JOIN,initial_snapshot_rollback
+ASH.N,Ashland,2008-11-14,LEAVE,leavers_joiners
+ASIX.N,AdvanSix,2016-10-03,JOIN,leavers_joiners
+ASIX.N,AdvanSix,2016-10-04,LEAVE,leavers_joiners
+ASN.N^J07,Archstone Smith,2004-12-20,JOIN,leavers_joiners
+ASN.N^J07,Archstone Smith,2007-10-08,LEAVE,leavers_joiners
+ASND.O^F99,Ascend Comm,1998-06-12,JOIN,leavers_joiners
+ASND.O^F99,Ascend Comm,1999-06-25,LEAVE,leavers_joiners
+ASO.N^K06,AmSouth Bancorp,1999-03-10,JOIN,leavers_joiners
+ASO.N^K06,AmSouth Bancorp,2006-11-06,LEAVE,leavers_joiners
+AT.N^K07,Alltel,1994-12-31,JOIN,initial_snapshot_rollback
+AT.N^K07,Alltel,2007-11-19,LEAVE,leavers_joiners
+ATI.N,ATI,1999-11-30,JOIN,leavers_joiners
+ATI.N,ATI,2015-07-02,LEAVE,leavers_joiners
+ATI.N^F99,Verizon Americas,1994-12-31,JOIN,initial_snapshot_rollback
+ATI.N^F99,Verizon Americas,1999-06-29,LEAVE,leavers_joiners
+ATO.N,Atmos Energy,2019-02-15,JOIN,leavers_joiners
+ATVI.OQ^J23,Activision,2015-08-31,JOIN,leavers_joiners
+ATVI.OQ^J23,Activision,2023-10-18,LEAVE,leavers_joiners
+AV.N^J07,Avaya,2000-10-02,JOIN,leavers_joiners
+AV.N^J07,Avaya,2007-10-26,LEAVE,leavers_joiners
+AVB.N,Avalonbay US,2007-01-10,JOIN,leavers_joiners
+AVGO.OQ,Broadcom,2014-05-08,JOIN,leavers_joiners
+AVP.N^A20,Avon Prdcts,1994-12-31,JOIN,initial_snapshot_rollback
+AVP.N^A20,Avon Prdcts,2015-03-23,LEAVE,leavers_joiners
+AVY.N,Avery Dennison Corp,1994-12-31,JOIN,initial_snapshot_rollback
+AW.N^L08,Allied Waste Ind,1999-08-02,JOIN,leavers_joiners
+AW.N^L08,Allied Waste Ind,2008-12-05,LEAVE,leavers_joiners
+AWE.N^J04,Nw Cngulr Wrles,2001-07-09,JOIN,leavers_joiners
+AWE.N^J04,Nw Cngulr Wrles,2004-10-27,LEAVE,leavers_joiners
+AWK.N,American Water,2016-03-04,JOIN,leavers_joiners
+AXON.OQ,Axon Enterprise,2023-05-04,JOIN,leavers_joiners
+AXP.N,American Express Company,1994-12-31,JOIN,initial_snapshot_rollback
+AYE.N^B11,Allegheny Enrgy,2000-12-11,JOIN,leavers_joiners
+AYE.N^B11,Allegheny Enrgy,2011-02-28,LEAVE,leavers_joiners
+AYI.N,Acuity,2016-05-03,JOIN,leavers_joiners
+AYI.N,Acuity,2018-06-18,LEAVE,leavers_joiners
+AZA.N^F01,ALZA,1994-12-31,JOIN,initial_snapshot_rollback
+AZA.N^F01,ALZA,2001-06-25,LEAVE,leavers_joiners
+AZO.N,Autozone,1996-12-31,JOIN,leavers_joiners
+B.N,Barrick Mining,1994-12-31,JOIN,initial_snapshot_rollback
+B.N,Barrick Mining,2002-07-22,LEAVE,leavers_joiners
+BA.N,Boeing Co,1994-12-31,JOIN,initial_snapshot_rollback
+BAC.N,Bank of America Corp,1994-12-31,JOIN,initial_snapshot_rollback
+BAC.N^I98,Bank America,1994-12-31,JOIN,initial_snapshot_rollback
+BAC.N^I98,Bank America,1998-10-01,LEAVE,leavers_joiners
+BALL.N,Ball Corp,1994-12-31,JOIN,initial_snapshot_rollback
+BAX.N,Baxter International Inc.,1994-12-31,JOIN,initial_snapshot_rollback
+BAY.N^H98,Nortel Ntwrks NA,1996-02-29,JOIN,leavers_joiners
+BAY.N^H98,Nortel Ntwrks NA,1998-08-31,LEAVE,leavers_joiners
+BBBY.OQ^E23,20230930-DK,1999-10-01,JOIN,leavers_joiners
+BBBY.OQ^E23,20230930-DK,2017-07-26,LEAVE,leavers_joiners
+BBI.N^A98,Barnett Banks,1994-12-31,JOIN,initial_snapshot_rollback
+BBI.N^A98,Barnett Banks,1998-01-12,LEAVE,leavers_joiners
+BBWI.N,Bath & Body,1994-12-31,JOIN,initial_snapshot_rollback
+BBWI.N,Bath & Body,2024-10-01,LEAVE,leavers_joiners
+BBY.N,Best Buy,1999-06-30,JOIN,leavers_joiners
+BC.N,Brunswick Corp,1994-12-31,JOIN,initial_snapshot_rollback
+BC.N,Brunswick Corp,2008-06-23,LEAVE,leavers_joiners
+BCR.N^L17,CR Bard,1994-12-31,JOIN,initial_snapshot_rollback
+BCR.N^L17,CR Bard,2018-01-03,LEAVE,leavers_joiners
+BDK.N^C10,Black & Decker,1994-12-31,JOIN,initial_snapshot_rollback
+BDK.N^C10,Black & Decker,2010-03-15,LEAVE,leavers_joiners
+BDX.N,Becton Dickinson and Co,1994-12-31,JOIN,initial_snapshot_rollback
+BEAM.N^E14,Suntory Global,1994-12-31,JOIN,initial_snapshot_rollback
+BEAM.N^E14,Suntory Global,2014-05-01,LEAVE,leavers_joiners
+BEN.N,Franklin Rsc,1998-04-29,JOIN,leavers_joiners
+BEV.N^L97,Beverly Enter,1994-12-31,JOIN,initial_snapshot_rollback
+BEV.N^L97,Beverly Enter,1997-12-04,LEAVE,leavers_joiners
+BFH.N,Bread Fincl Hldg,2013-12-23,JOIN,leavers_joiners
+BFH.N,Bread Fincl Hldg,2020-06-22,LEAVE,leavers_joiners
+BFI.N^H99,Browning-Ferris,1994-12-31,JOIN,initial_snapshot_rollback
+BFI.N^H99,Browning-Ferris,1999-08-02,LEAVE,leavers_joiners
+BFO.N^J00,Best Foods,1994-12-31,JOIN,initial_snapshot_rollback
+BFO.N^J00,Best Foods,2000-10-03,LEAVE,leavers_joiners
+BFb.N,Brown-Forman Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+BG.N,Bunge Global SA,2023-03-15,JOIN,leavers_joiners
+BGEN.OQ^K03,Biogen MA,2000-01-31,JOIN,leavers_joiners
+BGEN.OQ^K03,Biogen MA,2003-11-13,LEAVE,leavers_joiners
+BGG.N^G20,Briggs,1994-12-31,JOIN,initial_snapshot_rollback
+BGG.N^G20,Briggs,2001-04-03,LEAVE,leavers_joiners
+BHF.OQ,Brighthouse,2017-08-07,JOIN,leavers_joiners
+BHF.OQ,Brighthouse,2019-04-03,LEAVE,leavers_joiners
+BHMSQ.OB^A04,Bethlehem Steel,1994-12-31,JOIN,initial_snapshot_rollback
+BHMSQ.OB^A04,Bethlehem Steel,2000-12-11,LEAVE,leavers_joiners
+BIG.N^I24,Former Bl Stores,1998-01-20,JOIN,leavers_joiners
+BIG.N^I24,Former Bl Stores,2013-02-14,LEAVE,leavers_joiners
+BIIB.OQ,Biogen,2003-11-13,JOIN,leavers_joiners
+BIO.N,Bio Rad,2020-06-22,JOIN,leavers_joiners
+BIO.N,Bio Rad,2024-09-23,LEAVE,leavers_joiners
+BIVV.OQ^C18,Bioverativ,2017-02-02,JOIN,leavers_joiners
+BIVV.OQ^C18,Bioverativ,2017-02-03,LEAVE,leavers_joiners
+BJS.N^D10,BJ Serv,2002-05-15,JOIN,leavers_joiners
+BJS.N^D10,BJ Serv,2010-04-30,LEAVE,leavers_joiners
+BKB.N^J99,Bk of Boston,1994-12-31,JOIN,initial_snapshot_rollback
+BKB.N^J99,Bk of Boston,1999-10-01,LEAVE,leavers_joiners
+BKNG.OQ,Booking Hldg,2009-11-06,JOIN,leavers_joiners
+BKR.OQ,Baker Hughes Company,1994-12-31,JOIN,initial_snapshot_rollback
+BLDR.N,Builders FrstSrc,2023-12-18,JOIN,leavers_joiners
+BLK.N,BlackRock,2011-04-04,JOIN,leavers_joiners
+BLS.N^A07,Bellsouth US,1994-12-31,JOIN,initial_snapshot_rollback
+BLS.N^A07,Bellsouth US,2007-01-03,LEAVE,leavers_joiners
+BLY.N^L96,Bally Enter,1994-12-31,JOIN,initial_snapshot_rollback
+BLY.N^L96,Bally Enter,1996-12-18,LEAVE,leavers_joiners
+BMC.OQ^I13,BMC Software,1998-10-02,JOIN,leavers_joiners
+BMC.OQ^I13,BMC Software,2013-09-11,LEAVE,leavers_joiners
+BMET.OQ^J07,Biomet,1994-12-31,JOIN,initial_snapshot_rollback
+BMET.OQ^J07,Biomet,2007-07-12,LEAVE,leavers_joiners
+BMG.N^A01,Battle Mtn Gold,1996-07-20,JOIN,leavers_joiners
+BMG.N^A01,Battle Mtn Gold,1999-08-09,LEAVE,leavers_joiners
+BMY.N,Bristol-Myers Squibb Company,1994-12-31,JOIN,initial_snapshot_rollback
+BNET.O^B96,Nortel Ntwrks NA,1996-02-12,JOIN,leavers_joiners
+BNET.O^B96,Nortel Ntwrks NA,1996-02-29,LEAVE,leavers_joiners
+BNI.N^B10,Burlington Nrth,1994-12-31,JOIN,initial_snapshot_rollback
+BNI.N^B10,Burlington Nrth,2010-02-15,LEAVE,leavers_joiners
+BNL.N^F98,Bnfcal Co,1994-12-31,JOIN,initial_snapshot_rollback
+BNL.N^F98,Bnfcal Co,1998-07-01,LEAVE,leavers_joiners
+BNY.N,BONY Mellon,1995-03-31,JOIN,leavers_joiners
+BOAT.O^D99,Amer Marine Rec,1994-12-31,JOIN,initial_snapshot_rollback
+BOAT.O^D99,Amer Marine Rec,1997-01-07,LEAVE,leavers_joiners
+BOL.N^J07,Bausch & Lomb,1994-12-31,JOIN,initial_snapshot_rollback
+BOL.N^J07,Bausch & Lomb,2007-10-29,LEAVE,leavers_joiners
+BR.N,Broadridge,2018-06-18,JOIN,leavers_joiners
+BR.N^D06,Burlington Res,1994-12-31,JOIN,initial_snapshot_rollback
+BR.N^D06,Burlington Res,2006-04-03,LEAVE,leavers_joiners
+BRCM.OQ^B16,Broadco,2000-07-03,JOIN,leavers_joiners
+BRCM.OQ^B16,Broadco,2016-02-01,LEAVE,leavers_joiners
+BRKb.N,Berkshire,2010-02-15,JOIN,leavers_joiners
+BRL.N^L08,Barr Pharm,2006-02-27,JOIN,leavers_joiners
+BRL.N^L08,Barr Pharm,2008-12-23,LEAVE,leavers_joiners
+BRNO.O^H95,Bruno's,1994-12-31,JOIN,initial_snapshot_rollback
+BRNO.O^H95,Bruno's,1995-08-18,LEAVE,leavers_joiners
+BRO.N,Brown & Brown,2021-09-20,JOIN,leavers_joiners
+BSC.N^F08,Bear Stearns Cos,1998-07-01,JOIN,leavers_joiners
+BSC.N^F08,Bear Stearns Cos,2008-06-02,LEAVE,leavers_joiners
+BSET.OQ,Bassett Furn Ind,1994-12-31,JOIN,initial_snapshot_rollback
+BSET.OQ,Bassett Furn Ind,1995-11-01,LEAVE,leavers_joiners
+BSX.N,Boston,1995-02-24,JOIN,leavers_joiners
+BT.N^F99,Deutsche Bk,1994-12-31,JOIN,initial_snapshot_rollback
+BT.N^F99,Deutsche Bk,1999-06-04,LEAVE,leavers_joiners
+BTU.N^D16,Peabody Energy,2006-11-20,JOIN,leavers_joiners
+BTU.N^D16,Peabody Energy,2014-09-22,LEAVE,leavers_joiners
+BUD.N^K08,Anheuser-Busch,1994-12-31,JOIN,initial_snapshot_rollback
+BUD.N^K08,Anheuser-Busch,2008-11-19,LEAVE,leavers_joiners
+BVSN.OQ^C06,BroadVision,2000-11-06,JOIN,leavers_joiners
+BVSN.OQ^C06,BroadVision,2001-09-04,LEAVE,leavers_joiners
+BWA.N,Borgwarner,2011-12-19,JOIN,leavers_joiners
+BWA.N,Borgwarner,2025-03-24,LEAVE,leavers_joiners
+BX.N,Blackstone DE,2023-09-18,JOIN,leavers_joiners
+BXLT.N^F16,Baxalta,2015-07-01,JOIN,leavers_joiners
+BXLT.N^F16,Baxalta,2016-06-03,LEAVE,leavers_joiners
+BXP.N,BXP,2006-04-03,JOIN,leavers_joiners
+C.N,Citigroup Inc,1994-12-31,JOIN,initial_snapshot_rollback
+C.N,Citigroup,1998-09-21,LEAVE,leavers_joiners
+C.N,Citigroup,1998-10-08,JOIN,leavers_joiners
+C.N^K98,Old Carco,1994-12-31,JOIN,initial_snapshot_rollback
+C.N^K98,Old Carco,1998-11-13,LEAVE,leavers_joiners
+CA.OQ^K18,CA,1994-12-31,JOIN,initial_snapshot_rollback
+CA.OQ^K18,CA,2018-11-06,LEAVE,leavers_joiners
+CAH.N,Cardinal Health,1997-05-23,JOIN,leavers_joiners
+CAL.N,Caleres,1994-12-31,JOIN,initial_snapshot_rollback
+CAL.N,Caleres,1996-07-20,LEAVE,leavers_joiners
+CAM.N^D16,Cameron Intl,2008-01-29,JOIN,leavers_joiners
+CAM.N^D16,Cameron Intl,2016-04-04,LEAVE,leavers_joiners
+CAR.OQ,Avis Budget Grp,1995-05-01,JOIN,leavers_joiners
+CAR.OQ,Avis Budget Grp,2006-08-01,LEAVE,leavers_joiners
+CARR.N,Carrier Global,2020-04-03,JOIN,leavers_joiners
+CARS.N,Cars.com,2017-06-01,JOIN,leavers_joiners
+CARS.N,Cars.com,2017-06-02,LEAVE,leavers_joiners
+CASY.OQ,Caseys General Stores Inc,1994-12-31,JOIN,initial_snapshot_rollback
+CAT.N,Caterpillar Inc,1994-12-31,JOIN,initial_snapshot_rollback
+CB.N,Chubb Ltd CH,2002-01-30,JOIN,leavers_joiners
+CB.N,Chubb Ltd CH,2008-07-18,LEAVE,leavers_joiners
+CB.N,Chubb Ltd CH,2010-07-15,JOIN,leavers_joiners
+CB.N^A16,Chubb NJ,1994-12-31,JOIN,initial_snapshot_rollback
+CB.N^A16,Chubb NJ,2016-01-19,LEAVE,leavers_joiners
+CBB.N^A98,Caliber Sys,1995-11-29,JOIN,leavers_joiners
+CBB.N^A98,Caliber Sys,1998-01-27,LEAVE,leavers_joiners
+CBE.N^L12,Cooper Inds,1994-12-31,JOIN,initial_snapshot_rollback
+CBE.N^L12,Cooper Inds,2009-09-09,LEAVE,leavers_joiners
+CBE.N^L12,Cooper Inds,2011-11-23,JOIN,leavers_joiners
+CBE.N^L12,Cooper Inds,2012-12-03,LEAVE,leavers_joiners
+CBH.N^D08,Commerce Bancorp,2006-06-06,JOIN,leavers_joiners
+CBH.N^D08,Commerce Bancorp,2008-03-31,LEAVE,leavers_joiners
+CBOE.Z,Cboe Glo Markets,2017-03-01,JOIN,leavers_joiners
+CBRE.N,CBRE Group,2006-11-10,JOIN,leavers_joiners
+CBS.N^E00,CBS Co,1994-12-31,JOIN,initial_snapshot_rollback
+CBS.N^E00,CBS Co,2000-05-05,LEAVE,leavers_joiners
+CBSS.OQ^I07,BBVA USA TX,2004-12-20,JOIN,leavers_joiners
+CBSS.OQ^I07,BBVA USA TX,2007-09-07,LEAVE,leavers_joiners
+CC.N^K08,Circuit City,1994-12-31,JOIN,initial_snapshot_rollback
+CC.N^K08,Circuit City,2008-03-31,LEAVE,leavers_joiners
+CCB.N^B96,AB,1994-12-31,JOIN,initial_snapshot_rollback
+CCB.N^B96,AB,1996-02-12,LEAVE,leavers_joiners
+CCEP.OQ,Coca-Cola UK,1998-10-08,JOIN,leavers_joiners
+CCEP.OQ,Coca-Cola UK,2016-05-31,LEAVE,leavers_joiners
+CCI.N,Crown Castle,2012-03-14,JOIN,leavers_joiners
+CCK.N,Crown Holdings,1994-12-31,JOIN,initial_snapshot_rollback
+CCK.N,Crown Holdings,2000-12-11,LEAVE,leavers_joiners
+CCL.N,Carnival Corp,1998-12-22,JOIN,leavers_joiners
+CCU.N^G08,iHeartCommns,1997-09-01,JOIN,leavers_joiners
+CCU.N^G08,iHeartCommns,2008-07-31,LEAVE,leavers_joiners
+CDNS.OQ,Cadence Design,2017-09-18,JOIN,leavers_joiners
+CDW.OQ,CDW Corp,2019-09-23,JOIN,leavers_joiners
+CE.N,Celanese US DE,2018-12-24,JOIN,leavers_joiners
+CE.N,Celanese US DE,2025-03-24,LEAVE,leavers_joiners
+CE.N^B04,Concord EFS,2001-04-02,JOIN,leavers_joiners
+CE.N^B04,Concord EFS,2004-02-27,LEAVE,leavers_joiners
+CEG.N^C12,Constell Energy,1994-12-31,JOIN,initial_snapshot_rollback
+CEG.N^C12,Constell Energy,2012-03-13,LEAVE,leavers_joiners
+CEG.OQ,Constellation PA,2022-02-02,JOIN,leavers_joiners
+CELG.OQ^K19,Celgene,2006-11-06,JOIN,leavers_joiners
+CELG.OQ^K19,Celgene,2019-11-21,LEAVE,leavers_joiners
+CEN.N^K07,Thl/Cannae,1994-12-31,JOIN,initial_snapshot_rollback
+CEN.N^K07,Thl/Cannae,2001-04-02,LEAVE,leavers_joiners
+CEPH.OQ^J11,Cephalon,2008-11-17,JOIN,leavers_joiners
+CEPH.OQ^J11,Cephalon,2011-10-17,LEAVE,leavers_joiners
+CERN.OQ^F22,Cerner,2010-04-30,JOIN,leavers_joiners
+CERN.OQ^F22,Cerner,2022-06-08,LEAVE,leavers_joiners
+CF.N,CF Inds,2008-08-27,JOIN,leavers_joiners
+CF.N^H04,Charter One Finl,2000-06-19,JOIN,leavers_joiners
+CF.N^H04,Charter One Finl,2004-08-31,LEAVE,leavers_joiners
+CFC.N^G08,Countrywide Fncl,1997-06-17,JOIN,leavers_joiners
+CFC.N^G08,Countrywide Fncl,2008-07-01,LEAVE,leavers_joiners
+CFG.N,Citizns Fncl,2016-02-01,JOIN,leavers_joiners
+CFL.N^D98,Corestates Finl,1994-12-31,JOIN,initial_snapshot_rollback
+CFL.N^D98,Corestates Finl,1998-04-29,LEAVE,leavers_joiners
+CFN.N^C15,Carefusion,2009-09-01,JOIN,leavers_joiners
+CFN.N^C15,Carefusion,2015-03-18,LEAVE,leavers_joiners
+CG.N^K00,Columbia Energy,1994-12-31,JOIN,initial_snapshot_rollback
+CG.N^K00,Columbia Energy,2000-11-02,LEAVE,leavers_joiners
+CGP.N^A01,El Paso CGP,1994-12-31,JOIN,initial_snapshot_rollback
+CGP.N^A01,El Paso CGP,2001-01-30,LEAVE,leavers_joiners
+CHA.N^F00,Champion Intl,1994-12-31,JOIN,initial_snapshot_rollback
+CHA.N^F00,Champion Intl,2000-06-19,LEAVE,leavers_joiners
+CHD.N,Church & Dwight,2015-12-29,JOIN,leavers_joiners
+CHIR.OQ^D06,Novartis Vaccine,2000-11-24,JOIN,leavers_joiners
+CHIR.OQ^D06,Novartis Vaccine,2006-04-20,LEAVE,leavers_joiners
+CHK.N^F20,Expand Energy,2006-03-03,JOIN,leavers_joiners
+CHK.N^F20,Expand Energy,2018-03-19,LEAVE,leavers_joiners
+CHRS.OQ^F12,Charming Shoppes,1994-12-31,JOIN,initial_snapshot_rollback
+CHRS.OQ^F12,Charming Shoppes,1998-04-08,LEAVE,leavers_joiners
+CHRW.OQ,CH Robinson,2007-03-02,JOIN,leavers_joiners
+CHTR.OQ,Charter Commns,2016-09-08,JOIN,leavers_joiners
+CHX.OQ^G25,ChampionX,2018-05-09,JOIN,leavers_joiners
+CHX.OQ^G25,ChampionX,2018-05-10,LEAVE,leavers_joiners
+CI.N,The Cigna Group,1994-12-31,JOIN,initial_snapshot_rollback
+CIC.N^E95,Continental Corp,1994-12-31,JOIN,initial_snapshot_rollback
+CIC.N^E95,Continental Corp,1995-05-10,LEAVE,leavers_joiners
+CIEN.N,Ciena,2001-08-30,JOIN,leavers_joiners
+CIEN.N,Ciena,2009-12-21,LEAVE,leavers_joiners
+CIN.N^D06,Cinergy,1994-12-31,JOIN,initial_snapshot_rollback
+CIN.N^D06,Cinergy,2006-04-03,LEAVE,leavers_joiners
+CINF.OQ,Cincinnati Fin,1997-12-18,JOIN,leavers_joiners
+CIT.N^F01,Tyco Capital,2000-07-17,JOIN,leavers_joiners
+CIT.N^F01,Tyco Capital,2001-06-04,LEAVE,leavers_joiners
+CIT.N^K09,First Citizn Bnk,2004-10-27,JOIN,leavers_joiners
+CIT.N^K09,First Citizn Bnk,2009-07-27,LEAVE,leavers_joiners
+CKL.N^E95,Doosan Bobcat No,1994-12-31,JOIN,initial_snapshot_rollback
+CKL.N^E95,Doosan Bobcat No,1995-05-22,LEAVE,leavers_joiners
+CL.N,Colgate-Palmolive Company,1994-12-31,JOIN,initial_snapshot_rollback
+CLF.N,Cleveland-Cliffs,2009-12-21,JOIN,leavers_joiners
+CLF.N,Cleveland-Cliffs,2014-04-02,LEAVE,leavers_joiners
+CLX.N,The Clorox Company,1994-12-31,JOIN,initial_snapshot_rollback
+CMA.N^B26,Comerica,1995-12-01,JOIN,leavers_joiners
+CMA.N^B26,Comerica,2024-06-24,LEAVE,leavers_joiners
+CMCSA.OQ,Comcast,2002-11-19,JOIN,leavers_joiners
+CMCSK.OQ^L15,Comcast,1994-12-31,JOIN,initial_snapshot_rollback
+CMCSK.OQ^L15,Comcast,2002-11-19,LEAVE,leavers_joiners
+CMCSK.OQ^L15,Comcast,2015-09-21,JOIN,leavers_joiners
+CMCSK.OQ^L15,Comcast,2015-12-14,LEAVE,leavers_joiners
+CME.OQ,CME Grp,2006-08-11,JOIN,leavers_joiners
+CMG.N,Chipotle Mexican,2011-04-28,JOIN,leavers_joiners
+CMI.N,Cummins Inc,1994-12-31,JOIN,initial_snapshot_rollback
+CMS.N,CMS Energy,1999-05-03,JOIN,leavers_joiners
+CMVT.OQ^B07,Comverse Tech,1999-10-27,JOIN,leavers_joiners
+CMVT.OQ^B07,Comverse Tech,2007-02-01,LEAVE,leavers_joiners
+CMX.N^C07,Caremark Rx,2004-03-25,JOIN,leavers_joiners
+CMX.N^C07,Caremark Rx,2007-03-22,LEAVE,leavers_joiners
+CNC.N,Centene,2016-03-30,JOIN,leavers_joiners
+CNC.N^H02,CNO Fincl Grp,1997-01-14,JOIN,leavers_joiners
+CNC.N^H02,CNO Fincl Grp,2002-07-25,LEAVE,leavers_joiners
+CNDT.OQ,Conduent,2017-01-03,JOIN,leavers_joiners
+CNDT.OQ,Conduent,2017-01-04,LEAVE,leavers_joiners
+CNG.N^A00,Cons Natural Gas,1994-12-31,JOIN,initial_snapshot_rollback
+CNG.N^A00,Cons Natural Gas,2000-01-31,LEAVE,leavers_joiners
+CNP.N,"CenterPoint Energy, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+CNW.N^J15,XPO CNW,1994-12-31,JOIN,initial_snapshot_rollback
+CNW.N^J15,XPO CNW,1996-12-02,LEAVE,leavers_joiners
+CNX.N,CNX Resources,2006-06-28,JOIN,leavers_joiners
+CNX.N,CNX Resources,2016-03-04,LEAVE,leavers_joiners
+CNXT.OQ^D11,Lakestar Semi,2000-02-04,JOIN,leavers_joiners
+CNXT.OQ^D11,Lakestar Semi,2002-06-26,LEAVE,leavers_joiners
+COC.N^H02,ConocoPhlip Hldg,1999-08-09,JOIN,leavers_joiners
+COC.N^H02,ConocoPhlip Hldg,2002-09-03,LEAVE,leavers_joiners
+COF.N,Capital One Fin,1998-07-01,JOIN,leavers_joiners
+COHR.N,Coherent Corp.,1994-12-31,JOIN,initial_snapshot_rollback
+COIN.OQ,Coinbase Glo,2025-05-19,JOIN,leavers_joiners
+COL.N^K18,Rockwell Collins,2001-07-02,JOIN,leavers_joiners
+COL.N^K18,Rockwell Collins,2018-12-03,LEAVE,leavers_joiners
+COMS.OQ^D10,3Com,1996-01-02,JOIN,leavers_joiners
+COMS.OQ^D10,3Com,2000-07-28,LEAVE,leavers_joiners
+COO.OQ,Cooper,2016-09-23,JOIN,leavers_joiners
+COP.N,ConocoPhillips,1994-12-31,JOIN,initial_snapshot_rollback
+COR.N,Cencora,2001-08-30,JOIN,leavers_joiners
+COST.OQ,Costco Wholesale Corp,1994-12-31,JOIN,initial_snapshot_rollback
+COTY.N,Coty,2016-10-03,JOIN,leavers_joiners
+COTY.N,Coty,2020-09-21,LEAVE,leavers_joiners
+COV.N^A15,Covidien,2007-07-02,JOIN,leavers_joiners
+COV.N^A15,Covidien,2009-06-05,LEAVE,leavers_joiners
+COV.N^A15,Covidien,2011-03-01,JOIN,leavers_joiners
+COV.N^A15,Covidien,2015-01-27,LEAVE,leavers_joiners
+CPAY.N,Corpay,2018-06-20,JOIN,leavers_joiners
+CPGX.N^G16,Columbia Inc,2015-07-02,JOIN,leavers_joiners
+CPGX.N^G16,Columbia Inc,2016-07-06,LEAVE,leavers_joiners
+CPN.N^L05,Calpine,2000-12-01,JOIN,leavers_joiners
+CPN.N^L05,Calpine,2005-12-02,LEAVE,leavers_joiners
+CPRI.N,Capri Holdings,2013-11-13,JOIN,leavers_joiners
+CPRI.N,Capri Holdings,2020-05-12,LEAVE,leavers_joiners
+CPRT.OQ,Copart,2018-07-02,JOIN,leavers_joiners
+CPT.N,Camden Property,2022-04-04,JOIN,leavers_joiners
+CPWR.OQ^L14,Compuware,1999-01-04,JOIN,leavers_joiners
+CPWR.OQ^L14,Compuware,2012-01-03,LEAVE,leavers_joiners
+CRH.N,CRH,2025-12-22,JOIN,leavers_joiners
+CRL.N,Charles River Lb,2021-05-14,JOIN,leavers_joiners
+CRM.N,Salesforce,2008-09-15,JOIN,leavers_joiners
+CRR.N^F97,Conrail,1994-12-31,JOIN,initial_snapshot_rollback
+CRR.N^F97,Conrail,1997-05-23,LEAVE,leavers_joiners
+CRWD.OQ,CrowdStrike Hldg,2024-06-24,JOIN,leavers_joiners
+CSCO.OQ,Cisco Systems Inc,1994-12-31,JOIN,initial_snapshot_rollback
+CSE.N^K99,CNH Ind,1996-01-22,JOIN,leavers_joiners
+CSE.N^K99,CNH Ind,1999-11-15,LEAVE,leavers_joiners
+CSGP.OQ,Costar Grp,2022-09-19,JOIN,leavers_joiners
+CSR.N^F00,AEP Texas,1994-12-31,JOIN,initial_snapshot_rollback
+CSR.N^F00,AEP Texas,2000-06-15,LEAVE,leavers_joiners
+CSRA.N^D18,CSRA,2015-11-30,JOIN,leavers_joiners
+CSRA.N^D18,CSRA,2018-04-04,LEAVE,leavers_joiners
+CSX.OQ,CSX Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+CTAS.OQ,Cintas,2001-03-01,JOIN,leavers_joiners
+CTB.N^F21,Cooper Tire,1994-12-31,JOIN,initial_snapshot_rollback
+CTB.N^F21,Cooper Tire,2006-07-18,LEAVE,leavers_joiners
+CTLT.N^L24,Catalent,2020-09-21,JOIN,leavers_joiners
+CTLT.N^L24,Catalent,2024-12-23,LEAVE,leavers_joiners
+CTRA.N^E26,Coterra Energy,2008-06-23,JOIN,leavers_joiners
+CTSH.OQ,Cognizant Tech,2006-11-17,JOIN,leavers_joiners
+CTVA.N,Corteva,2019-06-03,JOIN,leavers_joiners
+CTX.N^H09,Centex,1994-12-31,JOIN,initial_snapshot_rollback
+CTX.N^H09,Centex,2009-08-19,LEAVE,leavers_joiners
+CTXS.OQ^J22,Citrix Systems,1999-12-01,JOIN,leavers_joiners
+CTXS.OQ^J22,Citrix Systems,2022-10-03,LEAVE,leavers_joiners
+CVC.N^F16,Cablevision syst,2010-12-20,JOIN,leavers_joiners
+CVC.N^F16,Cablevision syst,2016-06-24,LEAVE,leavers_joiners
+CVET.OQ^J22,Covetrus,2019-02-08,JOIN,leavers_joiners
+CVET.OQ^J22,Covetrus,2019-02-11,LEAVE,leavers_joiners
+CVG.N^J18,Convergys,2000-06-13,JOIN,leavers_joiners
+CVG.N^J18,Convergys,2009-12-21,LEAVE,leavers_joiners
+CVH.N^E13,Coventry Health,2005-08-30,JOIN,leavers_joiners
+CVH.N^E13,Coventry Health,2013-05-09,LEAVE,leavers_joiners
+CVNA.N,Carvana,2025-12-22,JOIN,leavers_joiners
+CVS.N,CVS Health,1996-07-01,JOIN,leavers_joiners
+CVSA.N,Covista,2009-06-09,JOIN,leavers_joiners
+CVSA.N,Covista,2012-10-01,LEAVE,leavers_joiners
+CVX.N,Chevron Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+CXO.N^A21,Concho Resources,2016-02-22,JOIN,leavers_joiners
+CXO.N^A21,Concho Resources,2021-01-21,LEAVE,leavers_joiners
+CXT.N,Crane NXT,1994-12-31,JOIN,initial_snapshot_rollback
+CXT.N,Crane NXT,2004-12-20,LEAVE,leavers_joiners
+CYM.N^L99,Cyprus Amax,1994-12-31,JOIN,initial_snapshot_rollback
+CYM.N^L99,Cyprus Amax,1999-10-18,LEAVE,leavers_joiners
+CYR.N^G96,Cray Research,1994-12-31,JOIN,initial_snapshot_rollback
+CYR.N^G96,Cray Research,1996-03-28,LEAVE,leavers_joiners
+CZR.OQ,Caesars Entertai,2021-03-22,JOIN,leavers_joiners
+CZR.OQ,Caesars Entertai,2025-09-22,LEAVE,leavers_joiners
+D.N,Dominion Energy Inc,1994-12-31,JOIN,initial_snapshot_rollback
+DAL.N,Delta Air,2013-09-11,JOIN,leavers_joiners
+DAL.N^J05,Delta Air,1994-12-31,JOIN,initial_snapshot_rollback
+DAL.N^J05,Delta Air,2005-08-19,LEAVE,leavers_joiners
+DASH.OQ,DoorDash,2025-03-24,JOIN,leavers_joiners
+DAY.N^B26,Dayforce,2021-09-20,JOIN,leavers_joiners
+DCN.N^C06,Dana Corp,1994-12-31,JOIN,initial_snapshot_rollback
+DCN.N^C06,Dana Corp,2006-03-03,LEAVE,leavers_joiners
+DD.N,Dupont De,2017-09-01,JOIN,leavers_joiners
+DD.N^I17,EIDP,1994-12-31,JOIN,initial_snapshot_rollback
+DD.N^I17,EIDP,2017-09-01,LEAVE,leavers_joiners
+DDOG.OQ,Datadog NV,2025-07-09,JOIN,leavers_joiners
+DDS.N,Dillard's,1994-12-31,JOIN,initial_snapshot_rollback
+DDS.N,Dillard's,2008-10-22,LEAVE,leavers_joiners
+DE.N,Deere & Co,1994-12-31,JOIN,initial_snapshot_rollback
+DEC.N^F98,Compaq Latin,1994-12-31,JOIN,initial_snapshot_rollback
+DEC.N^F98,Compaq Latin,1998-06-12,LEAVE,leavers_joiners
+DECK.N,Deckers Outdoor,2024-03-18,JOIN,leavers_joiners
+DELL.N,Dell Tech TX,2016-09-07,JOIN,leavers_joiners
+DELL.N,Dell Tech TX,2016-09-08,LEAVE,leavers_joiners
+DELL.N,Dell Tech TX,2024-09-23,JOIN,leavers_joiners
+DELL.OQ^J13,Dell,1996-09-06,JOIN,leavers_joiners
+DELL.OQ^J13,Dell,2013-10-29,LEAVE,leavers_joiners
+DF.N^K19,Dean Foods,2006-04-03,JOIN,leavers_joiners
+DF.N^K19,Dean Foods,2013-05-24,LEAVE,leavers_joiners
+DFS.N^E25,Discover Fincl,2007-07-02,JOIN,leavers_joiners
+DFS.N^E25,Discover Fincl,2025-05-19,LEAVE,leavers_joiners
+DG.N,Dollar General,2012-12-03,JOIN,leavers_joiners
+DG.N^G07,Dollar General,1998-07-16,JOIN,leavers_joiners
+DG.N^G07,Dollar General,2007-07-09,LEAVE,leavers_joiners
+DGN.N^J99,Data General,1994-12-31,JOIN,initial_snapshot_rollback
+DGN.N^J99,Data General,1999-10-13,LEAVE,leavers_joiners
+DGX.N,QuestDiagnostics,2002-12-12,JOIN,leavers_joiners
+DHI.N,DR Horton,2005-07-05,JOIN,leavers_joiners
+DHR.N,Danaher,1998-11-18,JOIN,leavers_joiners
+DI.N^I98,DII Indus,1994-12-31,JOIN,initial_snapshot_rollback
+DI.N^I98,DII Indus,1998-10-02,LEAVE,leavers_joiners
+DIGI.O^I98,Alcatel Lct Hldg,1994-12-31,JOIN,initial_snapshot_rollback
+DIGI.O^I98,Alcatel Lct Hldg,1998-08-28,LEAVE,leavers_joiners
+DINO.N,HF Sinclair,2018-06-18,JOIN,leavers_joiners
+DINO.N,HF Sinclair,2021-06-04,LEAVE,leavers_joiners
+DIS.N,The Walt Disney Company,1994-12-31,JOIN,initial_snapshot_rollback
+DISCK.OQ^D22,Warner Bros Dis,2014-08-07,JOIN,leavers_joiners
+DISCK.OQ^D22,Warner Bros Dis,2022-04-11,LEAVE,leavers_joiners
+DISH.OQ^A24,DISH Network,2017-03-13,JOIN,leavers_joiners
+DISH.OQ^A24,DISH Network,2023-06-20,LEAVE,leavers_joiners
+DJ.N^L07,Dow Jones & Co,1994-12-31,JOIN,initial_snapshot_rollback
+DJ.N^L07,Dow Jones & Co,2007-12-14,LEAVE,leavers_joiners
+DLPH.N^J20,Phinia Holdings,2017-12-05,JOIN,leavers_joiners
+DLPH.N^J20,Phinia Holdings,2017-12-06,LEAVE,leavers_joiners
+DLR.N,Digital Realty,2016-05-18,JOIN,leavers_joiners
+DLTR.OQ,Dollar Tree,2011-12-19,JOIN,leavers_joiners
+DLX.N,Deluxe,1994-12-31,JOIN,initial_snapshot_rollback
+DLX.N,Deluxe,2004-12-20,LEAVE,leavers_joiners
+DNB.N^B19,Dun & Bradstreet,1994-12-31,JOIN,initial_snapshot_rollback
+DNB.N^B19,Dun & Bradstreet,2000-10-03,LEAVE,leavers_joiners
+DNB.N^B19,Dun & Bradstreet,2008-12-02,JOIN,leavers_joiners
+DNB.N^B19,Dun & Bradstreet,2017-04-05,LEAVE,leavers_joiners
+DNR.N^G20,Denbury,2009-04-02,JOIN,leavers_joiners
+DNR.N^G20,Denbury,2015-03-23,LEAVE,leavers_joiners
+DO.N^D20,Diamond Offshore,2009-02-26,JOIN,leavers_joiners
+DO.N^D20,Diamond Offshore,2016-10-03,LEAVE,leavers_joiners
+DOC.N,Healthpeak,2008-03-31,JOIN,leavers_joiners
+DOV.N,Dover Corp,1994-12-31,JOIN,initial_snapshot_rollback
+DOW.N,Dow,2019-04-02,JOIN,leavers_joiners
+DOW.N^I17,Dow Chem,1994-12-31,JOIN,initial_snapshot_rollback
+DOW.N^I17,Dow Chem,2017-09-01,LEAVE,leavers_joiners
+DPH.N^J05,DPH,1999-05-28,JOIN,leavers_joiners
+DPH.N^J05,DPH,2005-10-11,LEAVE,leavers_joiners
+DPZ.OQ,Dominos Pizza,2020-05-12,JOIN,leavers_joiners
+DRE.N^J22,Duke Realty,2017-07-26,JOIN,leavers_joiners
+DRE.N^J22,Duke Realty,2022-10-03,LEAVE,leavers_joiners
+DRI.N,Darden,1995-05-30,JOIN,leavers_joiners
+DTE.N,DTE Energy Company,1994-12-31,JOIN,initial_snapshot_rollback
+DTM.N,DT Midstream,2021-07-01,JOIN,leavers_joiners
+DTM.N,DT Midstream,2021-07-02,LEAVE,leavers_joiners
+DTV.OQ^G15,DIRCTV,2006-12-04,JOIN,leavers_joiners
+DTV.OQ^G15,DIRCTV,2015-07-29,LEAVE,leavers_joiners
+DUK.N,Duke Energy Corp,1994-12-31,JOIN,initial_snapshot_rollback
+DVA.N,DaVita,2008-07-31,JOIN,leavers_joiners
+DVN.N,Devon Energy,2000-08-30,JOIN,leavers_joiners
+DXC.N,DXC Tech,1995-10-31,JOIN,leavers_joiners
+DXC.N,DXC Tech,2015-12-01,LEAVE,leavers_joiners
+DXC.N,DXC Tech,2017-04-04,JOIN,leavers_joiners
+DXC.N,DXC Tech,2023-10-03,LEAVE,leavers_joiners
+DXCM.OQ,Dexcom,2020-05-12,JOIN,leavers_joiners
+DYN.N^G12,Dynegy,2000-10-03,JOIN,leavers_joiners
+DYN.N^G12,Dynegy,2009-12-21,LEAVE,leavers_joiners
+E.N^E95,Transco Energy,1994-12-31,JOIN,initial_snapshot_rollback
+E.N^E95,Transco Energy,1995-01-18,LEAVE,leavers_joiners
+EA.OQ^H26,Electronic Arts,2002-07-22,JOIN,leavers_joiners
+EBAY.OQ,eBay,2002-07-22,JOIN,leavers_joiners
+EC.N^F06,Engelhard,1994-12-31,JOIN,initial_snapshot_rollback
+EC.N^F06,Engelhard,2006-06-06,LEAVE,leavers_joiners
+ECH.N^G98,Echlin Inc,1994-12-31,JOIN,initial_snapshot_rollback
+ECH.N^G98,Echlin Inc,1998-07-10,LEAVE,leavers_joiners
+ECHO.OQ,EchoStar Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+ECL.N,Ecolab Inc.,1994-12-31,JOIN,initial_snapshot_rollback
+ECO.A^B03,Echo Bay Mines,1994-12-31,JOIN,initial_snapshot_rollback
+ECO.A^B03,Echo Bay Mines,1998-01-20,LEAVE,leavers_joiners
+ED.N,"Consolidated Edison, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+EDS.N^H08,Peraton Entp,1998-08-10,JOIN,leavers_joiners
+EDS.N^H08,Peraton Entp,2008-08-27,LEAVE,leavers_joiners
+EFU.N^K00,Eastern Enter,1994-12-31,JOIN,initial_snapshot_rollback
+EFU.N^K00,Eastern Enter,2000-11-02,LEAVE,leavers_joiners
+EFX.N,Equifax,1997-06-18,JOIN,leavers_joiners
+EG.N,Everest Group,2017-06-19,JOIN,leavers_joiners
+EIX.N,Edison International,1994-12-31,JOIN,initial_snapshot_rollback
+EK.N^A12,Eastman Kodak,1994-12-31,JOIN,initial_snapshot_rollback
+EK.N^A12,Eastman Kodak,2010-12-20,LEAVE,leavers_joiners
+EL.N,Estee Lauder,2006-01-05,JOIN,leavers_joiners
+ELV.N,Elevance Health,2002-07-25,JOIN,leavers_joiners
+EMBC.OQ,Embecta,2022-04-01,JOIN,leavers_joiners
+EMBC.OQ,Embecta,2022-04-04,LEAVE,leavers_joiners
+EMC.N^I16,EMC US,1996-03-28,JOIN,leavers_joiners
+EMC.N^I16,EMC US,2016-09-08,LEAVE,leavers_joiners
+EME.N,EMCOR Grp,2025-09-22,JOIN,leavers_joiners
+EMN.N,Eastman Chemical,1994-12-31,JOIN,initial_snapshot_rollback
+EMN.N,Eastman Chemical,2025-11-04,LEAVE,leavers_joiners
+EMR.N,Emerson Electric Co,1994-12-31,JOIN,initial_snapshot_rollback
+ENDP.OQ^H22,Endo Intl,2015-01-27,JOIN,leavers_joiners
+ENDP.OQ^H22,Endo Intl,2017-03-02,LEAVE,leavers_joiners
+ENE.N^A02,Eron Dissolution,1994-12-31,JOIN,initial_snapshot_rollback
+ENE.N^A02,Eron Dissolution,2001-11-30,LEAVE,leavers_joiners
+ENPH.OQ,Enphase Energy,2021-01-07,JOIN,leavers_joiners
+ENPH.OQ,Enphase Energy,2025-09-22,LEAVE,leavers_joiners
+ENS.N^H97,TXU Gas,1994-12-31,JOIN,initial_snapshot_rollback
+ENS.N^H97,TXU Gas,1997-08-05,LEAVE,leavers_joiners
+EOG.N,EOG Resources,2000-11-02,JOIN,leavers_joiners
+EOP.N^B07,Equity Office,2001-10-10,JOIN,leavers_joiners
+EOP.N^B07,Equity Office,2007-02-12,LEAVE,leavers_joiners
+EP.N^E12,El Paso,1999-10-26,JOIN,leavers_joiners
+EP.N^E12,El Paso,2012-05-25,LEAVE,leavers_joiners
+EPAM.N,EPAM,2021-12-14,JOIN,leavers_joiners
+EQ.N^G09,Embarq,2006-05-18,JOIN,leavers_joiners
+EQ.N^G09,Embarq,2009-07-01,LEAVE,leavers_joiners
+EQIX.OQ,Equinix,2015-03-23,JOIN,leavers_joiners
+EQR.N,Equity Resident,2001-12-03,JOIN,leavers_joiners
+EQT.N,EQT Corp,2008-12-19,JOIN,leavers_joiners
+EQT.N,EQT Corp,2018-11-13,LEAVE,leavers_joiners
+EQT.N,EQT Corp,2022-10-03,JOIN,leavers_joiners
+ERIE.OQ,Erie Indemnity,2024-09-23,JOIN,leavers_joiners
+ES.N,Eversource,2009-03-17,JOIN,leavers_joiners
+ESRX.OQ^L18,Evernorth Health,2003-09-26,JOIN,leavers_joiners
+ESRX.OQ^L18,Evernorth Health,2018-12-24,LEAVE,leavers_joiners
+ESS.N,Essex Prpty Tr,2014-04-02,JOIN,leavers_joiners
+ESY.N^E95,eSystems,1994-12-31,JOIN,initial_snapshot_rollback
+ESY.N^E95,eSystems,1995-05-01,LEAVE,leavers_joiners
+ETFC.OQ^J20,E*TRADE Financl,2004-04-01,JOIN,leavers_joiners
+ETFC.OQ^J20,E*TRADE Financl,2020-10-07,LEAVE,leavers_joiners
+ETN.N,Eaton Corporation PLC,1994-12-31,JOIN,initial_snapshot_rollback
+ETR.N,Entergy Corp,1994-12-31,JOIN,initial_snapshot_rollback
+ETSY.N,ETSY,2020-09-21,JOIN,leavers_joiners
+ETSY.N,ETSY,2024-09-23,LEAVE,leavers_joiners
+EVHC.N^J18,Envision Hlthcr,2016-12-02,JOIN,leavers_joiners
+EVHC.N^J18,Envision Hlthcr,2018-10-11,LEAVE,leavers_joiners
+EVHC.N^L16,Env Heal Hld,2016-12-02,JOIN,leavers_joiners
+EVHC.N^L16,Env Heal Hld,2016-12-02,LEAVE,leavers_joiners
+EVRG.OQ,Evergy,2018-06-05,JOIN,leavers_joiners
+EW.N,Edwards Lifesci,2011-04-01,JOIN,leavers_joiners
+EXC.OQ,Exelon Corp,1994-12-31,JOIN,initial_snapshot_rollback
+EXE.OQ,Expand Energy,2025-03-24,JOIN,leavers_joiners
+EXPD.N,Expeditors Intl,2007-10-10,JOIN,leavers_joiners
+EXPE.OQ,expedia group,2007-10-02,JOIN,leavers_joiners
+EXR.N,Extra Space Strg,2016-01-19,JOIN,leavers_joiners
+F.N,Ford Motor Co,1994-12-31,JOIN,initial_snapshot_rollback
+FANG.OQ,Diamondback,2018-12-03,JOIN,leavers_joiners
+FAST.OQ,Fastenal,2008-09-15,JOIN,leavers_joiners
+FBF.N^D04,FleetBoston Fin,1994-12-31,JOIN,initial_snapshot_rollback
+FBF.N^D04,FleetBoston Fin,2004-04-01,LEAVE,leavers_joiners
+FBIN.N,Fortune Brand,2016-06-24,JOIN,leavers_joiners
+FBIN.N,Fortune Brand,2022-12-19,LEAVE,leavers_joiners
+FBO.N^C96,Federal Paper,1994-12-31,JOIN,initial_snapshot_rollback
+FBO.N^C96,Federal Paper,1996-03-13,LEAVE,leavers_joiners
+FCN.N^J98,First Chicgo NBD,1995-12-01,JOIN,leavers_joiners
+FCN.N^J98,First Chicgo NBD,1998-10-02,LEAVE,leavers_joiners
+FCPT.N,Four Corners,2015-11-10,JOIN,leavers_joiners
+FCPT.N,Four Corners,2015-11-11,LEAVE,leavers_joiners
+FCX.N,Freeport Mcmoran,1995-11-13,JOIN,leavers_joiners
+FCXb.N^K95,Freeport Mcmoran,1995-07-31,JOIN,leavers_joiners
+FCXb.N^K95,Freeport Mcmoran,1995-11-13,LEAVE,leavers_joiners
+FDC.N^I07,First Data,1994-12-31,JOIN,initial_snapshot_rollback
+FDC.N^I07,First Data,2007-09-25,LEAVE,leavers_joiners
+FDO.N^G15,Family Dlr,2001-08-06,JOIN,leavers_joiners
+FDO.N^G15,Family Dlr,2015-07-07,LEAVE,leavers_joiners
+FDS.N,Factset Rsrch,2021-12-20,JOIN,leavers_joiners
+FDX.N,FedEx Corp,1994-12-31,JOIN,initial_snapshot_rollback
+FDXF.N,FedEx Freight Holding Company Inc,1994-12-31,JOIN,initial_snapshot_rollback
+FE.N,FirstEnergy,1997-11-07,JOIN,leavers_joiners
+FERG.N,Ferguson Enterprises Inc,1994-12-31,JOIN,initial_snapshot_rollback
+FFB.N^A96,Fst Fidelty Banc,1994-12-31,JOIN,initial_snapshot_rollback
+FFB.N^A96,Fst Fidelty Banc,1996-01-02,LEAVE,leavers_joiners
+FFIV.OQ,F5,2010-12-20,JOIN,leavers_joiners
+FG.N^D98,USF & G CORP,1994-12-31,JOIN,initial_snapshot_rollback
+FG.N^D98,USF & G CORP,1998-04-27,LEAVE,leavers_joiners
+FHI.N,Federated Hermes,2003-04-16,JOIN,leavers_joiners
+FHI.N,Federated Hermes,2013-01-02,LEAVE,leavers_joiners
+FHN.N,Frst Horizon,2002-05-06,JOIN,leavers_joiners
+FHN.N,Frst Horizon,2013-06-24,LEAVE,leavers_joiners
+FICO.N,Fair Isaac,2023-03-20,JOIN,leavers_joiners
+FIS.N,Fidelity Ntl Inf,2006-11-10,JOIN,leavers_joiners
+FISV.OQ,Fiserv,2001-04-02,JOIN,leavers_joiners
+FITB.N,Fifth Third,1996-03-08,JOIN,leavers_joiners
+FIX.N,Comfort Sys,2025-12-22,JOIN,leavers_joiners
+FJ.N^K00,Fort James,1997-08-13,JOIN,leavers_joiners
+FJ.N^K00,Fort James,1997-08-14,LEAVE,leavers_joiners
+FJ.N^K00,Fort James,2000-11-24,LEAVE,leavers_joiners
+FL.N^I25,Foot Locker,1994-12-31,JOIN,initial_snapshot_rollback
+FL.N^I25,Foot Locker,1999-01-04,LEAVE,leavers_joiners
+FL.N^I25,Foot Locker,2016-04-04,JOIN,leavers_joiners
+FL.N^I25,Foot Locker,2019-08-09,LEAVE,leavers_joiners
+FLE.N^A09,Fleetwood Enter,1994-12-31,JOIN,initial_snapshot_rollback
+FLE.N^A09,Fleetwood Enter,2000-01-31,LEAVE,leavers_joiners
+FLEX.OQ,Flex Ltd,1994-12-31,JOIN,initial_snapshot_rollback
+FLIR.OQ^E21,FLIR System,2009-01-02,JOIN,leavers_joiners
+FLIR.OQ^E21,FLIR System,2021-05-14,LEAVE,leavers_joiners
+FLM.N^D03,Fleming,1994-12-31,JOIN,initial_snapshot_rollback
+FLM.N^D03,Fleming,1997-12-24,LEAVE,leavers_joiners
+FLR.N,Fluor,2000-12-22,JOIN,leavers_joiners
+FLR.N,Fluor,2019-06-04,LEAVE,leavers_joiners
+FLR_w.N^L00,Fluor,2000-12-22,JOIN,leavers_joiners
+FLR_w.N^L00,Fluor,2001-01-02,LEAVE,leavers_joiners
+FLS.N,Flowserve,2008-10-02,JOIN,leavers_joiners
+FLS.N,Flowserve,2021-03-22,LEAVE,leavers_joiners
+FMC.N,FMC,1994-12-31,JOIN,initial_snapshot_rollback
+FMC.N,FMC,2002-01-02,LEAVE,leavers_joiners
+FMC.N,FMC,2009-08-19,JOIN,leavers_joiners
+FMC.N,FMC,2025-03-24,LEAVE,leavers_joiners
+FMY.N^E99,Fred Meyer,1998-07-10,JOIN,leavers_joiners
+FMY.N^E99,Fred Meyer,1999-05-28,LEAVE,leavers_joiners
+FNB.N^L95,FIRST CHICAGO,1994-12-31,JOIN,initial_snapshot_rollback
+FNB.N^L95,FIRST CHICAGO,1995-12-01,LEAVE,leavers_joiners
+FNM.N^G10,Fannie Mae,1994-12-31,JOIN,initial_snapshot_rollback
+FNM.N^G10,Fannie Mae,2008-09-11,LEAVE,leavers_joiners
+FOSL.OQ,Fossil Group,2012-04-04,JOIN,leavers_joiners
+FOSL.OQ,Fossil Group,2016-01-05,LEAVE,leavers_joiners
+FOX.OQ,Fox,2019-03-19,JOIN,leavers_joiners
+FOXA.OQ,Fox,2019-03-19,JOIN,leavers_joiners
+FPC.N^K00,Florida Progress,1999-06-22,JOIN,leavers_joiners
+FPC.N^K00,Florida Progress,2000-12-01,LEAVE,leavers_joiners
+FRC.N^E23,Frst Rep Bk,2019-01-02,JOIN,leavers_joiners
+FRC.N^E23,Frst Rep Bk,2023-05-04,LEAVE,leavers_joiners
+FRE.N^G10,Freddie Mac,1994-12-31,JOIN,initial_snapshot_rollback
+FRE.N^G10,Freddie Mac,2008-09-11,LEAVE,leavers_joiners
+FRM.N^L96,First Mississipp,1994-12-31,JOIN,initial_snapshot_rollback
+FRM.N^L96,First Mississipp,1995-10-23,LEAVE,leavers_joiners
+FRO.N^I99,Global Cros Nrt,1996-12-31,JOIN,leavers_joiners
+FRO.N^I99,Global Cros Nrt,1999-09-29,LEAVE,leavers_joiners
+FRT.N,Federal Rlty Inv,2016-02-01,JOIN,leavers_joiners
+FRX.N^G14,Forest Labs,2000-11-22,JOIN,leavers_joiners
+FRX.N^G14,Forest Labs,2014-07-01,LEAVE,leavers_joiners
+FSH.N^K06,Fisher,2004-08-03,JOIN,leavers_joiners
+FSH.N^K06,Fisher,2006-11-10,LEAVE,leavers_joiners
+FSLR.OQ,First Solar,2009-10-16,JOIN,leavers_joiners
+FSLR.OQ,First Solar,2017-03-20,LEAVE,leavers_joiners
+FSLR.OQ,First Solar,2022-12-19,JOIN,leavers_joiners
+FSLb.N^L06,Nxp USA,2004-12-03,JOIN,leavers_joiners
+FSLb.N^L06,Nxp USA,2006-12-04,LEAVE,leavers_joiners
+FSR.N^B01,US Bancorp,1999-01-04,JOIN,leavers_joiners
+FSR.N^B01,US Bancorp,2001-02-27,LEAVE,leavers_joiners
+FTI.N,TechnipFMC,2017-01-17,JOIN,leavers_joiners
+FTI.N,TechnipFMC,2021-02-12,LEAVE,leavers_joiners
+FTI.N^A17,FMC Technologies,2009-06-05,JOIN,leavers_joiners
+FTI.N^A17,FMC Technologies,2017-01-17,LEAVE,leavers_joiners
+FTL.N^E00,Fruit of Loom,1995-05-30,JOIN,leavers_joiners
+FTL.N^E00,Fruit of Loom,1999-10-01,LEAVE,leavers_joiners
+FTNT.OQ,Fortinet,2018-10-11,JOIN,leavers_joiners
+FTR.OQ^D20,Frontier Comm,2001-02-27,JOIN,leavers_joiners
+FTR.OQ^D20,Frontier Comm,2017-03-20,LEAVE,leavers_joiners
+FTRE.OQ,Fortrea Holdings,2023-07-03,JOIN,leavers_joiners
+FTRE.OQ,Fortrea Holdings,2023-07-06,LEAVE,leavers_joiners
+FTV.N,Fortive,2016-07-05,JOIN,leavers_joiners
+FWC.N^K02,Foster Wheel Nl,1994-12-31,JOIN,initial_snapshot_rollback
+FWC.N^K02,Foster Wheel Nl,2000-01-31,LEAVE,leavers_joiners
+G.N^J05,Gillette,1994-12-31,JOIN,initial_snapshot_rollback
+G.N^J05,Gillette,2005-10-03,LEAVE,leavers_joiners
+GAP.N,Gap,1994-12-31,JOIN,initial_snapshot_rollback
+GAP.N,Gap,2022-02-03,LEAVE,leavers_joiners
+GAP.N^L10,Great Atlantic,1994-12-31,JOIN,initial_snapshot_rollback
+GAP.N^L10,Great Atlantic,2000-08-30,LEAVE,leavers_joiners
+GAS.N^G16,Southern Gas,2011-12-13,JOIN,leavers_joiners
+GAS.N^G16,Southern Gas,2016-07-01,LEAVE,leavers_joiners
+GAS.N^L11,Nicor,1994-12-31,JOIN,initial_snapshot_rollback
+GAS.N^L11,Nicor,2011-12-12,LEAVE,leavers_joiners
+GD.N,General Dynamics Corp,1994-12-31,JOIN,initial_snapshot_rollback
+GDDY.N,GoDaddy,2024-06-24,JOIN,leavers_joiners
+GDT.N^D06,Guidant,1996-12-18,JOIN,leavers_joiners
+GDT.N^D06,Guidant,2006-04-24,LEAVE,leavers_joiners
+GDW.N^J06,Golden West,1994-12-31,JOIN,initial_snapshot_rollback
+GDW.N^J06,Golden West,2006-10-02,LEAVE,leavers_joiners
+GE.N,General Electric Co,1994-12-31,JOIN,initial_snapshot_rollback
+GEHC.OQ,GE Healthcare,2023-01-04,JOIN,leavers_joiners
+GEN.OQ,Gen Digital,2003-03-31,JOIN,leavers_joiners
+GENZ.OQ^D11,Genzyme,2001-12-14,JOIN,leavers_joiners
+GENZ.OQ^D11,Genzyme,2011-04-04,LEAVE,leavers_joiners
+GEV.N,GE Vernova,2024-04-02,JOIN,leavers_joiners
+GFSa.A^K98,Gian of Maryland,1994-12-31,JOIN,initial_snapshot_rollback
+GFSa.A^K98,Gian of Maryland,1998-07-16,LEAVE,leavers_joiners
+GGP.N^D09,GCP Retail,2007-07-02,JOIN,leavers_joiners
+GGP.N^D09,GCP Retail,2008-11-13,LEAVE,leavers_joiners
+GGP.N^H18,GCP Retail,2013-12-10,JOIN,leavers_joiners
+GGP.N^H18,GCP Retail,2018-08-28,LEAVE,leavers_joiners
+GHC.N,Graham Holdings,2007-12-31,JOIN,leavers_joiners
+GHC.N,Graham Holdings,2014-09-22,LEAVE,leavers_joiners
+GIDL.O^J97,Gidding & Lewis,1994-12-31,JOIN,initial_snapshot_rollback
+GIDL.O^J97,Gidding & Lewis,1997-07-16,LEAVE,leavers_joiners
+GILD.OQ,Gilead Sciences,2004-07-01,JOIN,leavers_joiners
+GIS.N,General Mills Inc,1994-12-31,JOIN,initial_snapshot_rollback
+GL.N,Globe Life Inc.,1994-12-31,JOIN,initial_snapshot_rollback
+GLD.N^E97,Santa Fe Pacific,1994-12-31,JOIN,initial_snapshot_rollback
+GLD.N^E97,Santa Fe Pacific,1997-05-05,LEAVE,leavers_joiners
+GLK.N^G05,Great Lakes Chem,1994-12-31,JOIN,initial_snapshot_rollback
+GLK.N^G05,Great Lakes Chem,2005-07-05,LEAVE,leavers_joiners
+GLW.N,Corning Incorporated,1994-12-31,JOIN,initial_snapshot_rollback
+GM.N,GM,2013-06-07,JOIN,leavers_joiners
+GM.N^F09,Motors GUC Trust,1994-12-31,JOIN,initial_snapshot_rollback
+GM.N^F09,Motors GUC Trust,2009-06-03,LEAVE,leavers_joiners
+GMCR.OQ^C16,Keurig Green,2014-03-24,JOIN,leavers_joiners
+GMCR.OQ^C16,Keurig Green,2016-03-07,LEAVE,leavers_joiners
+GME.N,GameStop,2007-12-14,JOIN,leavers_joiners
+GME.N,GameStop,2016-04-25,LEAVE,leavers_joiners
+GNRC.N,Generac Hldg,2021-03-22,JOIN,leavers_joiners
+GNT.N^G98,Conseco Finl,1996-03-13,JOIN,leavers_joiners
+GNT.N^G98,Conseco Finl,1998-07-01,LEAVE,leavers_joiners
+GNW.N,Genworth Fincl,2005-12-02,JOIN,leavers_joiners
+GNW.N,Genworth Fincl,2015-11-18,LEAVE,leavers_joiners
+GOOG.OQ,Alphabet,2014-04-03,JOIN,leavers_joiners
+GOOGL.OQ,Alphabet,2006-04-03,JOIN,leavers_joiners
+GOSHA.OQ^G05,Oshkosh B'Gosh,1994-12-31,JOIN,initial_snapshot_rollback
+GOSHA.OQ^G05,Oshkosh B'Gosh,1995-05-30,LEAVE,leavers_joiners
+GP.N^L05,Georgia-Pacific,1994-12-31,JOIN,initial_snapshot_rollback
+GP.N^L05,Georgia-Pacific,2005-12-20,LEAVE,leavers_joiners
+GPC.N,Genuine Parts Co,1994-12-31,JOIN,initial_snapshot_rollback
+GPN.N,Global Payments,2016-04-25,JOIN,leavers_joiners
+GPU.N^K01,GPU Inc,1995-02-09,JOIN,leavers_joiners
+GPU.N^K01,GPU Inc,2001-11-07,LEAVE,leavers_joiners
+GR.N^G12,Goodrich,1994-12-31,JOIN,initial_snapshot_rollback
+GR.N^G12,Goodrich,2012-07-31,LEAVE,leavers_joiners
+GRA.N^I21,W R Grace,1994-12-31,JOIN,initial_snapshot_rollback
+GRA.N^I21,W R Grace,2000-12-11,LEAVE,leavers_joiners
+GRMN.N,Garmin,2012-12-12,JOIN,leavers_joiners
+GRN.N^L98,General Re,1994-12-31,JOIN,initial_snapshot_rollback
+GRN.N^L98,General Re,1998-12-22,LEAVE,leavers_joiners
+GS.N,Goldman Sachs,2002-07-22,JOIN,leavers_joiners
+GSX.N^J98,SPX Tech,1994-12-31,JOIN,initial_snapshot_rollback
+GSX.N^J98,SPX Tech,1998-10-07,LEAVE,leavers_joiners
+GT.OQ,Goodyear Tire,1994-12-31,JOIN,initial_snapshot_rollback
+GT.OQ,Goodyear Tire,2019-02-27,LEAVE,leavers_joiners
+GTE.N^G00,GTE,1994-12-31,JOIN,initial_snapshot_rollback
+GTE.N^G00,GTE,2000-07-03,LEAVE,leavers_joiners
+GTW.N^J07,Gateway,1998-04-27,JOIN,leavers_joiners
+GTW.N^J07,Gateway,2006-08-01,LEAVE,leavers_joiners
+GTX.N^I20,Garrett Motion,2018-10-01,JOIN,leavers_joiners
+GTX.N^I20,Garrett Motion,2018-10-02,LEAVE,leavers_joiners
+GWF.N^G97,Great West Fn,1994-12-31,JOIN,initial_snapshot_rollback
+GWF.N^G97,Great West Fn,1997-07-01,LEAVE,leavers_joiners
+GWW.N,WW Grainger Inc,1994-12-31,JOIN,initial_snapshot_rollback
+GX.N^A02,Global Crossing,1999-09-29,JOIN,leavers_joiners
+GX.N^A02,Global Crossing,2001-10-10,LEAVE,leavers_joiners
+H.N^D07,Anywhere Real,2006-08-01,JOIN,leavers_joiners
+H.N^D07,Anywhere Real,2007-04-10,LEAVE,leavers_joiners
+H.N^G01,Harcourt Gen,1994-12-31,JOIN,initial_snapshot_rollback
+H.N^G01,Harcourt Gen,2001-06-28,LEAVE,leavers_joiners
+HAL.N,Halliburton Company,1994-12-31,JOIN,initial_snapshot_rollback
+HAR.N^C17,HARMAN,2006-02-01,JOIN,leavers_joiners
+HAR.N^C17,HARMAN,2017-03-13,LEAVE,leavers_joiners
+HAS.OQ,"Hasbro, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+HBAN.OQ,Huntington Banc,1997-08-06,JOIN,leavers_joiners
+HBI.N^L25,Hanesbrands,2015-03-23,JOIN,leavers_joiners
+HBI.N^L25,Hanesbrands,2021-12-20,LEAVE,leavers_joiners
+HBOC.O^A99,HBO & COMPANY,1997-10-23,JOIN,leavers_joiners
+HBOC.O^A99,HBO & COMPANY,1999-01-13,LEAVE,leavers_joiners
+HCA.N,HCA Healthcare,2015-01-27,JOIN,leavers_joiners
+HCA.N^K06,HCA,1994-12-31,JOIN,initial_snapshot_rollback
+HCA.N^K06,HCA,2006-11-20,LEAVE,leavers_joiners
+HCBK.OQ^K15,Hudson City Bcp,2007-02-15,JOIN,leavers_joiners
+HCBK.OQ^K15,Hudson City Bcp,2015-11-03,LEAVE,leavers_joiners
+HCR.N^L07,Manor Care,1998-09-28,JOIN,leavers_joiners
+HCR.N^L07,Manor Care,2007-11-09,LEAVE,leavers_joiners
+HD.N,"The Home Depot, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+HDL.N^C08,Handleman,1994-12-31,JOIN,initial_snapshot_rollback
+HDL.N^C08,Handleman,1996-03-08,LEAVE,leavers_joiners
+HES.N^G25,Hess,1994-12-31,JOIN,initial_snapshot_rollback
+HES.N^G25,Hess,2025-07-23,LEAVE,leavers_joiners
+HET.N^A08,HARRAH S,1995-07-03,JOIN,leavers_joiners
+HET.N^A08,HARRAH S,1995-07-03,LEAVE,leavers_joiners
+HET.N^A08,HARRAH S,2008-01-29,LEAVE,leavers_joiners
+HFS.N^L97,HFS Inc,1996-08-16,JOIN,leavers_joiners
+HFS.N^L97,HFS Inc,1997-12-18,LEAVE,leavers_joiners
+HI.N^C03,HSBC Fnce,1994-12-31,JOIN,initial_snapshot_rollback
+HI.N^C03,HSBC Fnce,2003-03-31,LEAVE,leavers_joiners
+HIG.N,Hartford Insur,1995-12-20,JOIN,leavers_joiners
+HII.N,Huntington US,2018-01-03,JOIN,leavers_joiners
+HLT.N,Hilton Wrldwide,2017-06-19,JOIN,leavers_joiners
+HLT.N^J07,Park Hotels,1994-12-31,JOIN,initial_snapshot_rollback
+HLT.N^J07,Park Hotels,2007-10-25,LEAVE,leavers_joiners
+HM.N^L01,Homestake,1994-12-31,JOIN,initial_snapshot_rollback
+HM.N^L01,Homestake,2001-12-17,LEAVE,leavers_joiners
+HMA.N^A14,Health Mgmt,2001-11-07,JOIN,leavers_joiners
+HMA.N^A14,Health Mgmt,2007-03-02,LEAVE,leavers_joiners
+HMX.N^K08,XMH,1994-12-31,JOIN,initial_snapshot_rollback
+HMX.N^K08,XMH,1995-05-30,LEAVE,leavers_joiners
+HNZ.N^F13,Kraft Heinz Food,1994-12-31,JOIN,initial_snapshot_rollback
+HNZ.N^F13,Kraft Heinz Food,2013-06-07,LEAVE,leavers_joiners
+HOG.N,Harley Davidson,2000-01-31,JOIN,leavers_joiners
+HOG.N,Harley Davidson,2020-06-22,LEAVE,leavers_joiners
+HOLX.OQ^D26,Hologic,2016-03-30,JOIN,leavers_joiners
+HON.OQ,Honeywell International Inc,1994-12-31,JOIN,initial_snapshot_rollback
+HONA.OQ,Honeywell Aerospace Inc,1994-12-31,JOIN,initial_snapshot_rollback
+HOOD.OQ,Robinhood,2025-09-22,JOIN,leavers_joiners
+HOT.N^I16,Starwood Hotls,2000-11-17,JOIN,leavers_joiners
+HOT.N^I16,Starwood Hotls,2016-09-23,LEAVE,leavers_joiners
+HP.N,Helmerich,1994-12-31,JOIN,initial_snapshot_rollback
+HP.N,Helmerich,1999-12-31,LEAVE,leavers_joiners
+HP.N,Helmerich,2010-03-01,JOIN,leavers_joiners
+HP.N,Helmerich,2020-05-22,LEAVE,leavers_joiners
+HPC.N^K08,Hercules,1994-12-31,JOIN,initial_snapshot_rollback
+HPC.N^K08,Hercules,2008-11-14,LEAVE,leavers_joiners
+HPE.N,HPE,2015-11-02,JOIN,leavers_joiners
+HPQ.N,HP Inc,1994-12-31,JOIN,initial_snapshot_rollback
+HRB.N,H&R Block,1994-12-31,JOIN,initial_snapshot_rollback
+HRB.N,H&R Block,2020-09-21,LEAVE,leavers_joiners
+HRC.N^C03,Encompass Health,1997-01-07,JOIN,leavers_joiners
+HRC.N^C03,Encompass Health,2003-03-21,LEAVE,leavers_joiners
+HRL.N,Hormel Foods,2009-03-04,JOIN,leavers_joiners
+HSH.N^H14,Hillshire Brands,1994-12-31,JOIN,initial_snapshot_rollback
+HSH.N^H14,Hillshire Brands,2012-06-29,LEAVE,leavers_joiners
+HSIC.OQ,Henry Schein,2015-03-18,JOIN,leavers_joiners
+HSP.N^I15,Hospira,2004-05-03,JOIN,leavers_joiners
+HSP.N^I15,Hospira,2015-09-03,LEAVE,leavers_joiners
+HST.OQ,Host Hotels,2007-03-20,JOIN,leavers_joiners
+HSY.N,The Hershey Company,1994-12-31,JOIN,initial_snapshot_rollback
+HUBB.N,Hubbell,2023-10-18,JOIN,leavers_joiners
+HUM.N,Humana DE,1995-12-01,JOIN,leavers_joiners
+HWM.N,Howmet Aerospace Inc.,1994-12-31,JOIN,initial_snapshot_rollback
+I.N^D96,First Interstat,1994-12-31,JOIN,initial_snapshot_rollback
+I.N^D96,First Interstat,1996-04-01,LEAVE,leavers_joiners
+IBKR.OQ,Intractive Brk,2025-08-28,JOIN,leavers_joiners
+IBM.N,International Business Machines Corp,1994-12-31,JOIN,initial_snapshot_rollback
+ICE.N,Interconti Exc,2007-09-26,JOIN,leavers_joiners
+IDXX.OQ,IDEXX Labs,2017-01-05,JOIN,leavers_joiners
+IEX.N,IDEX,2019-08-09,JOIN,leavers_joiners
+IFF.N,International Flavors & Fragrances Inc.,1994-12-31,JOIN,initial_snapshot_rollback
+IGT.N^D15,IGT,2001-09-04,JOIN,leavers_joiners
+IGT.N^D15,IGT,2014-06-19,LEAVE,leavers_joiners
+IILGV.OQ^E16,ILG,2016-05-13,JOIN,leavers_joiners
+IILGV.OQ^E16,ILG,2016-05-16,LEAVE,leavers_joiners
+IKN.N^K08,Ricoh USA,1994-12-31,JOIN,initial_snapshot_rollback
+IKN.N^K08,Ricoh USA,2000-06-29,LEAVE,leavers_joiners
+ILMN.OQ,Illumina,2015-11-19,JOIN,leavers_joiners
+ILMN.OQ,Illumina,2024-06-24,LEAVE,leavers_joiners
+IMNX.O^G02,Immunex Corp,2001-09-21,JOIN,leavers_joiners
+IMNX.O^G02,Immunex Corp,2002-07-17,LEAVE,leavers_joiners
+INCY.OQ,Incyte,2017-02-28,JOIN,leavers_joiners
+INFO.N^B22,IHS Markit,2017-06-02,JOIN,leavers_joiners
+INFO.N^B22,IHS Markit,2022-03-02,LEAVE,leavers_joiners
+INGR.OQ^L06,Intergraph,1994-12-31,JOIN,initial_snapshot_rollback
+INGR.OQ^L06,Intergraph,1997-07-25,LEAVE,leavers_joiners
+INTC.OQ,Intel Corp,1994-12-31,JOIN,initial_snapshot_rollback
+INTU.OQ,Intuit,2000-12-11,JOIN,leavers_joiners
+INVH.N,Invitation Homes,2022-09-19,JOIN,leavers_joiners
+IP.N,International Paper Co,1994-12-31,JOIN,initial_snapshot_rollback
+IPG.N^K25,Interpublic Grp,1994-12-31,JOIN,initial_snapshot_rollback
+IPG.N^K25,Interpublic Grp,2025-11-28,LEAVE,leavers_joiners
+IPGP.OQ,IPG Photonics,2018-03-07,JOIN,leavers_joiners
+IPGP.OQ,IPG Photonics,2022-06-21,LEAVE,leavers_joiners
+IQV.N,IQVIA Hldgs,2017-08-29,JOIN,leavers_joiners
+IR.N,Ingersoll Ran,2020-02-03,JOIN,leavers_joiners
+IRM.N,Iron Mountain,2009-01-06,JOIN,leavers_joiners
+ISRG.OQ,Intuitive,2008-06-02,JOIN,leavers_joiners
+IT.N,Gartner,2017-04-05,JOIN,leavers_joiners
+ITT.N,ITT,1996-01-02,JOIN,leavers_joiners
+ITT.N,ITT,2011-11-01,LEAVE,leavers_joiners
+ITT.N^B98,ITT Co,1994-12-31,JOIN,initial_snapshot_rollback
+ITT.N^B98,ITT Co,1998-02-23,LEAVE,leavers_joiners
+ITW.N,Illinois Tool Works Inc,1994-12-31,JOIN,initial_snapshot_rollback
+IVZ.N,Invesco,2008-08-21,JOIN,leavers_joiners
+J.N,Jacobs Solutions,2007-10-26,JOIN,leavers_joiners
+JAVA.OQ^B10,Oracle America,1994-12-31,JOIN,initial_snapshot_rollback
+JAVA.OQ^B10,Oracle America,2010-01-29,LEAVE,leavers_joiners
+JBGS.N,JBG Smith,2017-07-18,JOIN,leavers_joiners
+JBGS.N,JBG Smith,2017-07-19,LEAVE,leavers_joiners
+JBHT.OQ,JB Hunt Trans,2015-07-01,JOIN,leavers_joiners
+JBL.N,Jabil,2001-01-30,JOIN,leavers_joiners
+JBL.N,Jabil,2014-11-05,LEAVE,leavers_joiners
+JBL.N,Jabil,2023-12-18,JOIN,leavers_joiners
+JCI.N,Johnson Controls International PLC,1994-12-31,JOIN,initial_snapshot_rollback
+JCI.N,Johnson cntrls,2007-07-02,JOIN,leavers_joiners
+JCI.N,Johnson cntrls,2007-07-02,LEAVE,leavers_joiners
+JCI.N,Johnson cntrls,2009-03-17,LEAVE,leavers_joiners
+JCI.N,Johnson cntrls,2010-08-27,JOIN,leavers_joiners
+JCI.N^I16,Johnson Cntrl,1994-12-31,JOIN,initial_snapshot_rollback
+JCI.N^I16,Johnson Cntrl,2016-09-06,LEAVE,leavers_joiners
+JCP.N^E20,Old Copper Co,1994-12-31,JOIN,initial_snapshot_rollback
+JCP.N^E20,Old Copper Co,2013-12-02,LEAVE,leavers_joiners
+JEF.N,Jefferies Fincl,2007-08-27,JOIN,leavers_joiners
+JEF.N,Jefferies Fincl,2019-09-26,LEAVE,leavers_joiners
+JH.N^E07,Harland Clarke,1994-12-31,JOIN,initial_snapshot_rollback
+JH.N^E07,Harland Clarke,1998-04-01,LEAVE,leavers_joiners
+JHF.N^D04,John Hancock Fin,2001-06-28,JOIN,leavers_joiners
+JHF.N^D04,John Hancock Fin,2004-04-29,LEAVE,leavers_joiners
+JKHY.OQ,JHA,2018-11-13,JOIN,leavers_joiners
+JNJ.N,Johnson & Johnson,1994-12-31,JOIN,initial_snapshot_rollback
+JNPR.N^G25,Juniper Networks,2006-06-02,JOIN,leavers_joiners
+JNPR.N^G25,Juniper Networks,2025-07-09,LEAVE,leavers_joiners
+JNS.N^E17,Janus US Hldg,2000-07-13,JOIN,leavers_joiners
+JNS.N^E17,Janus US Hldg,2011-11-23,LEAVE,leavers_joiners
+JNY.N^D14,Jones Group,2001-12-17,JOIN,leavers_joiners
+JNY.N^D14,Jones Group,2009-03-04,LEAVE,leavers_joiners
+JOS.N^E00,Jostens,1994-12-31,JOIN,initial_snapshot_rollback
+JOS.N^E00,Jostens,2000-05-10,LEAVE,leavers_joiners
+JOY.N^D17,Komatsu Mining,2011-02-28,JOIN,leavers_joiners
+JOY.N^D17,Komatsu Mining,2015-10-08,LEAVE,leavers_joiners
+JP.N^D06,Jefferson-Pilot,1994-12-31,JOIN,initial_snapshot_rollback
+JP.N^D06,Jefferson-Pilot,2006-04-03,LEAVE,leavers_joiners
+JPM.N,JPMorgan Chase & Co,1994-12-31,JOIN,initial_snapshot_rollback
+JWN.N^E25,Nordstrom,1994-12-31,JOIN,initial_snapshot_rollback
+JWN.N^E25,Nordstrom,2020-06-22,LEAVE,leavers_joiners
+K.N^L25,Kellanova,1994-12-31,JOIN,initial_snapshot_rollback
+K.N^L25,Kellanova,2025-12-11,LEAVE,leavers_joiners
+KATE.N^G17,Kate Spade & Co,1994-12-31,JOIN,initial_snapshot_rollback
+KATE.N^G17,Kate Spade & Co,2008-12-02,LEAVE,leavers_joiners
+KBH.N,KB Home,1994-12-31,JOIN,initial_snapshot_rollback
+KBH.N,KB Home,2009-12-21,LEAVE,leavers_joiners
+KD.N,Kyndryl Holdings,2021-11-04,JOIN,leavers_joiners
+KD.N,Kyndryl Holdings,2021-11-05,LEAVE,leavers_joiners
+KDP.OQ,Keurig Dr Pepper,2008-10-07,JOIN,leavers_joiners
+KDP.OQ,Keurig Dr Pepper,2018-07-02,LEAVE,leavers_joiners
+KDP.OQ,Keurig Dr Pepper,2022-06-21,JOIN,leavers_joiners
+KEY.N,KeyCorp,1994-12-31,JOIN,initial_snapshot_rollback
+KEYS.N,Keysight Tech,2018-11-06,JOIN,leavers_joiners
+KG.N^C11,King Pharm,2000-10-04,JOIN,leavers_joiners
+KG.N^C11,King Pharm,2010-12-20,LEAVE,leavers_joiners
+KHC.OQ,Kraft Heinz,2015-07-06,JOIN,leavers_joiners
+KIM.N,Kimco Realty,2006-04-03,JOIN,leavers_joiners
+KKR.N,KKR & Co,2024-06-24,JOIN,leavers_joiners
+KLAC.OQ,KLA Corp,1997-09-15,JOIN,leavers_joiners
+KLG.N^I25,WK Kellogg,2023-10-02,JOIN,leavers_joiners
+KLG.N^I25,WK Kellogg,2023-10-03,LEAVE,leavers_joiners
+KM.N^L02,Sears,1994-12-31,JOIN,initial_snapshot_rollback
+KM.N^L02,Sears,2002-01-17,LEAVE,leavers_joiners
+KMB.OQ,Kimberly-Clark Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+KMG.N^H06,Kerr-McGee,1994-12-31,JOIN,initial_snapshot_rollback
+KMG.N^H06,Kerr-McGee,2006-08-11,LEAVE,leavers_joiners
+KMI.N,Kinder Morgan DE,2012-05-25,JOIN,leavers_joiners
+KMI.N^E07,Kinder Kansas,2000-12-12,JOIN,leavers_joiners
+KMI.N^E07,Kinder Kansas,2007-05-31,LEAVE,leavers_joiners
+KMX.N,Carmax,2010-06-28,JOIN,leavers_joiners
+KMX.N,Carmax,2025-10-31,LEAVE,leavers_joiners
+KO.N,Coca-Cola Co,1994-12-31,JOIN,initial_snapshot_rollback
+KR.N,Kroger Co,1994-12-31,JOIN,initial_snapshot_rollback
+KRB.N^A06,MBNA,1994-12-31,JOIN,initial_snapshot_rollback
+KRB.N^A06,MBNA,2006-01-03,LEAVE,leavers_joiners
+KRFT.OQ^G15,Kraft Foods Grp,2012-10-02,JOIN,leavers_joiners
+KRFT.OQ^G15,Kraft Foods Grp,2015-07-06,LEAVE,leavers_joiners
+KRI.N^F06,Knight Ridder,1994-12-31,JOIN,initial_snapshot_rollback
+KRI.N^F06,Knight Ridder,2006-06-28,LEAVE,leavers_joiners
+KSE.N^H07,Keyspan,2000-08-21,JOIN,leavers_joiners
+KSE.N^H07,Keyspan,2007-08-27,LEAVE,leavers_joiners
+KSS.N,Kohls,1998-08-14,JOIN,leavers_joiners
+KSS.N,Kohls,2020-09-21,LEAVE,leavers_joiners
+KSU.N^L21,KC Southern,1999-04-05,JOIN,leavers_joiners
+KSU.N^L21,KC Southern,2000-07-13,LEAVE,leavers_joiners
+KSU.N^L21,KC Southern,2013-05-24,JOIN,leavers_joiners
+KSU.N^L21,KC Southern,2021-12-14,LEAVE,leavers_joiners
+KTB.N,Kontoor Brands,2019-05-23,JOIN,leavers_joiners
+KTB.N,Kontoor Brands,2019-05-24,LEAVE,leavers_joiners
+KVUE.N,Kenvue,2023-08-25,JOIN,leavers_joiners
+KWP.N^K99,King World Prod,1994-12-31,JOIN,initial_snapshot_rollback
+KWP.N^K99,King World Prod,1999-11-16,LEAVE,leavers_joiners
+L.N,Loews,1995-05-10,JOIN,leavers_joiners
+LDG.N^J08,Longs Drug Store,1994-12-31,JOIN,initial_snapshot_rollback
+LDG.N^J08,Longs Drug Store,2001-07-02,LEAVE,leavers_joiners
+LDOS.N,Leidos Holdings,2009-12-21,JOIN,leavers_joiners
+LDOS.N,Leidos Holdings,2013-09-23,LEAVE,leavers_joiners
+LDOS.N,Leidos Holdings,2019-08-09,JOIN,leavers_joiners
+LDW.N^L00,Firstgroup Intl,1995-04-03,JOIN,leavers_joiners
+LDW.N^L00,Firstgroup Intl,1999-12-08,LEAVE,leavers_joiners
+LEG.N,Leggett & Platt,1999-10-18,JOIN,leavers_joiners
+LEG.N,Leggett & Platt,2021-12-20,LEAVE,leavers_joiners
+LEH.N^I08,Lehman Bros Hldg,1998-01-12,JOIN,leavers_joiners
+LEH.N^I08,Lehman Bros Hldg,2008-09-17,LEAVE,leavers_joiners
+LEN.N,Lennar,2005-10-04,JOIN,leavers_joiners
+LH.N,Labcorp Hldg,2004-11-01,JOIN,leavers_joiners
+LHX.N,"L3Harris Technologies, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+LHX.N,"L3harris Tech,",1999-11-08,LEAVE,leavers_joiners
+LHX.N,"L3harris Tech,",2008-09-22,JOIN,leavers_joiners
+LIFE.OQ^B14,Life Tech Corp,2008-11-24,JOIN,leavers_joiners
+LIFE.OQ^B14,Life Tech Corp,2014-01-24,LEAVE,leavers_joiners
+LII.N,LII,2024-12-23,JOIN,leavers_joiners
+LIN.OQ,Linde PLC,1994-12-31,JOIN,initial_snapshot_rollback
+LITE.OQ,Lumentum Holdings Inc.,1994-12-31,JOIN,initial_snapshot_rollback
+LK.N^C95,Lockheed,1994-12-31,JOIN,initial_snapshot_rollback
+LK.N^C95,Lockheed,1995-03-16,LEAVE,leavers_joiners
+LKQ.OQ,LKQ,2016-05-23,JOIN,leavers_joiners
+LKQ.OQ,LKQ,2025-12-22,LEAVE,leavers_joiners
+LLL.N^G19,L3 Tech,2004-12-01,JOIN,leavers_joiners
+LLL.N^G19,L3 Tech,2019-07-01,LEAVE,leavers_joiners
+LLTC.OQ^C17,Linear Tech,2000-04-03,JOIN,leavers_joiners
+LLTC.OQ^C17,Linear Tech,2017-03-13,LEAVE,leavers_joiners
+LLX.N^J97,Louisiana Land,1994-12-31,JOIN,initial_snapshot_rollback
+LLX.N^J97,Louisiana Land,1997-10-23,LEAVE,leavers_joiners
+LLY.N,Eli Lilly and Company,1994-12-31,JOIN,initial_snapshot_rollback
+LM.N^H20,Legg Mason,2006-04-24,JOIN,leavers_joiners
+LM.N^H20,Legg Mason,2016-12-02,LEAVE,leavers_joiners
+LMT.N,Lockheed Martn,1995-03-16,JOIN,leavers_joiners
+LNC.N,LNC,1994-12-31,JOIN,initial_snapshot_rollback
+LNC.N,LNC,2023-09-18,LEAVE,leavers_joiners
+LNT.OQ,Alliant Energy,2016-07-01,JOIN,leavers_joiners
+LO.N^F15,Lorillard,2008-06-11,JOIN,leavers_joiners
+LO.N^F15,Lorillard,2015-06-12,LEAVE,leavers_joiners
+LOR.N^D96,LMTS,1994-12-31,JOIN,initial_snapshot_rollback
+LOR.N^D96,LMTS,1996-04-23,LEAVE,leavers_joiners
+LOTS.O^H95,Lotus Dev Corp,1994-12-31,JOIN,initial_snapshot_rollback
+LOTS.O^H95,Lotus Dev Corp,1995-07-05,LEAVE,leavers_joiners
+LOW.N,Lowe's Companies Inc,1994-12-31,JOIN,initial_snapshot_rollback
+LPX.N,Louisiana-Pacifc,1994-12-31,JOIN,initial_snapshot_rollback
+LPX.N,Louisiana-Pacifc,2006-11-10,LEAVE,leavers_joiners
+LRCX.OQ,Lam Research,2012-06-05,JOIN,leavers_joiners
+LSI.OQ^E14,LSI,1995-12-14,JOIN,leavers_joiners
+LSI.OQ^E14,LSI,2014-05-08,LEAVE,leavers_joiners
+LU.N^L06,Nokia of America,1996-10-01,JOIN,leavers_joiners
+LU.N^L06,Nokia of America,2006-12-01,LEAVE,leavers_joiners
+LUB.N^E22,Luby's,1994-12-31,JOIN,initial_snapshot_rollback
+LUB.N^E22,Luby's,1996-12-31,LEAVE,leavers_joiners
+LULU.OQ,Lululemon,2023-10-18,JOIN,leavers_joiners
+LUMN.N,Lumen Tech,1999-03-25,JOIN,leavers_joiners
+LUMN.N,Lumen Tech,2023-03-20,LEAVE,leavers_joiners
+LUV.N,Southwest Airlines Co,1994-12-31,JOIN,initial_snapshot_rollback
+LVLT.N^K17,Level 3 Parent,2014-11-05,JOIN,leavers_joiners
+LVLT.N^K17,Level 3 Parent,2017-10-13,LEAVE,leavers_joiners
+LVS.N,LVSC,2019-10-03,JOIN,leavers_joiners
+LW.N,Lamb Weston Hldg,2016-11-10,JOIN,leavers_joiners
+LW.N,Lamb Weston Hldg,2016-11-11,LEAVE,leavers_joiners
+LW.N,Lamb Weston Hldg,2018-12-03,JOIN,leavers_joiners
+LXK.N^K16,Lexmark Intl,1999-08-13,JOIN,leavers_joiners
+LXK.N^K16,Lexmark Intl,2012-10-01,LEAVE,leavers_joiners
+LYB.N,Lyondell,2012-09-05,JOIN,leavers_joiners
+LYV.N,Live Nation,2019-12-23,JOIN,leavers_joiners
+M.N,Macy's,1995-11-08,JOIN,leavers_joiners
+M.N,Macy's,2020-04-06,LEAVE,leavers_joiners
+MA.N,Mastercard,2008-07-18,JOIN,leavers_joiners
+MAA.N,Mid-America Apt,2016-12-02,JOIN,leavers_joiners
+MAC.N,Macerich,2013-05-09,JOIN,leavers_joiners
+MAC.N,Macerich,2019-12-23,LEAVE,leavers_joiners
+MAI.N^G95,M/A-COM,1994-12-31,JOIN,initial_snapshot_rollback
+MAI.N^G95,M/A-COM,1995-07-03,LEAVE,leavers_joiners
+MAR.OQ,"Marriott International, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+MAS.N,Masco Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+MAT.OQ,Mattel,1994-12-31,JOIN,initial_snapshot_rollback
+MAT.OQ,Mattel,2019-06-07,LEAVE,leavers_joiners
+MAY.N^H05,May Department,1994-12-31,JOIN,initial_snapshot_rollback
+MAY.N^H05,May Department,2005-08-30,LEAVE,leavers_joiners
+MBC.N,MasterBrand,2022-12-15,JOIN,leavers_joiners
+MBC.N,MasterBrand,2022-12-19,LEAVE,leavers_joiners
+MBI.N,MBIA,1996-12-02,JOIN,leavers_joiners
+MBI.N,MBIA,2009-12-21,LEAVE,leavers_joiners
+MCD.N,McDonald's Corp,1994-12-31,JOIN,initial_snapshot_rollback
+MCHP.OQ,Microchip Tech,2007-09-07,JOIN,leavers_joiners
+MCIC.O^I98,MCI Comm,1994-12-31,JOIN,initial_snapshot_rollback
+MCIC.O^I98,MCI Comm,1998-09-16,LEAVE,leavers_joiners
+MCK.N,McKesson,1999-01-13,JOIN,leavers_joiners
+MCO.N,Moody's,2000-10-03,JOIN,leavers_joiners
+MCWEQ.OQ^G02,MCI,2001-06-08,JOIN,leavers_joiners
+MCWEQ.OQ^G02,MCI,2001-06-11,LEAVE,leavers_joiners
+MD.N^H97,Mcdonnell Dougl,1994-12-31,JOIN,initial_snapshot_rollback
+MD.N^H97,Mcdonnell Dougl,1997-08-01,LEAVE,leavers_joiners
+MDLZ.OQ,Mondelez Intl,2007-04-02,JOIN,leavers_joiners
+MDP.N^L21,Hawkeye Acqsn,1994-12-31,JOIN,initial_snapshot_rollback
+MDP.N^L21,Hawkeye Acqsn,2011-01-04,LEAVE,leavers_joiners
+MDR.N^A20,McDermott Intern,1994-12-31,JOIN,initial_snapshot_rollback
+MDR.N^A20,McDermott Intern,2003-08-20,LEAVE,leavers_joiners
+MDT.N,Medtronic PLC,1994-12-31,JOIN,initial_snapshot_rollback
+MEA.N^A02,Mead,1994-12-31,JOIN,initial_snapshot_rollback
+MEA.N^A02,Mead,2002-01-29,LEAVE,leavers_joiners
+MEDI.OQ^F07,Medimmune LLC,2000-06-15,JOIN,leavers_joiners
+MEDI.OQ^F07,Medimmune LLC,2007-06-01,LEAVE,leavers_joiners
+MEE.N^F11,Alpha Appalachia,1994-12-31,JOIN,initial_snapshot_rollback
+MEE.N^F11,Alpha Appalachia,2000-12-22,LEAVE,leavers_joiners
+MEE.N^F11,Alpha Appalachia,2008-06-23,JOIN,leavers_joiners
+MEE.N^F11,Alpha Appalachia,2011-06-02,LEAVE,leavers_joiners
+MEL.N^G07,Mellon Financial,1994-12-31,JOIN,initial_snapshot_rollback
+MEL.N^G07,Mellon Financial,2007-07-02,LEAVE,leavers_joiners
+MER.N^A09,Merrill Lyn,1994-12-31,JOIN,initial_snapshot_rollback
+MER.N^A09,Merrill Lyn,2009-01-02,LEAVE,leavers_joiners
+MERQE.OQ^A06,Hewlett Packard,2000-06-29,JOIN,leavers_joiners
+MERQE.OQ^A06,Hewlett Packard,2006-01-04,LEAVE,leavers_joiners
+MET.N,MetLife,2000-12-11,JOIN,leavers_joiners
+META.OQ,Meta Platforms,2013-12-23,JOIN,leavers_joiners
+MFE.N^C11,McAfee US,2008-12-23,JOIN,leavers_joiners
+MFE.N^C11,McAfee US,2011-03-01,LEAVE,leavers_joiners
+MGM.N,MGM Resorts Intl,2017-07-26,JOIN,leavers_joiners
+MHK.N,Mohawk Inds,2013-12-23,JOIN,leavers_joiners
+MHK.N,Mohawk Inds,2025-12-22,LEAVE,leavers_joiners
+MHS.N^D12,Medco Health Sol,2003-08-20,JOIN,leavers_joiners
+MHS.N^D12,Medco Health Sol,2012-04-02,LEAVE,leavers_joiners
+MHS_w.N^H03,Medco Health Sol,2003-08-20,JOIN,leavers_joiners
+MHS_w.N^H03,Medco Health Sol,2003-08-20,LEAVE,leavers_joiners
+MI.N^G11,Marshall Ilsley,2002-02-11,JOIN,leavers_joiners
+MI.N^G11,Marshall Ilsley,2011-07-06,LEAVE,leavers_joiners
+MII.N^F99,Morton Intl,1997-04-30,JOIN,leavers_joiners
+MII.N^F99,Morton Intl,1997-04-30,LEAVE,leavers_joiners
+MII.N^F99,Morton Intl,1999-06-22,LEAVE,leavers_joiners
+MIL.N^G10,EMD Millipore,1994-12-31,JOIN,initial_snapshot_rollback
+MIL.N^G10,EMD Millipore,2010-07-15,LEAVE,leavers_joiners
+MIR.N^E00,Mirage Resorts,1997-08-06,JOIN,leavers_joiners
+MIR.N^E00,Mirage Resorts,2000-06-01,LEAVE,leavers_joiners
+MIR.N^G03,GenOn Energ,2001-04-03,JOIN,leavers_joiners
+MIR.N^G03,GenOn Energ,2003-07-17,LEAVE,leavers_joiners
+MJN.N^F17,Mead Johnson,2009-12-21,JOIN,leavers_joiners
+MJN.N^F17,Mead Johnson,2017-06-15,LEAVE,leavers_joiners
+MKC.N,McCormick,2003-03-21,JOIN,leavers_joiners
+MKG.N^J00,Mallinckro,1994-12-31,JOIN,initial_snapshot_rollback
+MKG.N^J00,Mallinckro,2000-10-18,LEAVE,leavers_joiners
+MKTX.OQ,MarketAxess,2019-07-01,JOIN,leavers_joiners
+MKTX.OQ,MarketAxess,2025-09-22,LEAVE,leavers_joiners
+ML.N^C95,Martin Maretta,1994-12-31,JOIN,initial_snapshot_rollback
+ML.N^C95,Martin Maretta,1995-03-16,LEAVE,leavers_joiners
+MLM.N,Martin Mari Mat,2014-07-02,JOIN,leavers_joiners
+MMI.N^E12,Motorola Mobilit,2011-01-04,JOIN,leavers_joiners
+MMI.N^E12,Motorola Mobilit,2012-05-22,LEAVE,leavers_joiners
+MMM.N,3M Company,1994-12-31,JOIN,initial_snapshot_rollback
+MNK.N^J20,Keenova,2014-08-19,JOIN,leavers_joiners
+MNK.N^J20,Keenova,2017-07-26,LEAVE,leavers_joiners
+MNR.N^I98,MANOR CARE,1994-12-31,JOIN,initial_snapshot_rollback
+MNR.N^I98,MANOR CARE,1998-09-28,LEAVE,leavers_joiners
+MNST.OQ,Monster Beverage,2012-06-29,JOIN,leavers_joiners
+MO.N,Altria Group Inc,1994-12-31,JOIN,initial_snapshot_rollback
+MOB.N^K99,Mobil,1994-12-31,JOIN,initial_snapshot_rollback
+MOB.N^K99,Mobil,1999-12-01,LEAVE,leavers_joiners
+MOH.N,Molina Health,2022-03-02,JOIN,leavers_joiners
+MOLX.OQ^L13,Molex,1999-12-01,JOIN,leavers_joiners
+MOLX.OQ^L13,Molex,2013-12-10,LEAVE,leavers_joiners
+MON.N^F18,Monsanto,2002-08-14,JOIN,leavers_joiners
+MON.N^F18,Monsanto,2018-06-07,LEAVE,leavers_joiners
+MOS.N,Mosaic,2011-09-26,JOIN,leavers_joiners
+MPC.N,Marathon Ptrlum,2011-07-01,JOIN,leavers_joiners
+MPWR.OQ,Monolithic Power,2021-02-12,JOIN,leavers_joiners
+MRK.N,Merck & Co Inc,1994-12-31,JOIN,initial_snapshot_rollback
+MRN.N^G96,Morrison Knudsen,1994-12-31,JOIN,initial_snapshot_rollback
+MRN.N^G96,Morrison Knudsen,1995-12-20,LEAVE,leavers_joiners
+MRNA.OQ,Moderna,2021-07-21,JOIN,leavers_joiners
+MRO.N^K24,Marathn Oil,1994-12-31,JOIN,initial_snapshot_rollback
+MRO.N^K24,Marathn Oil,2024-11-26,LEAVE,leavers_joiners
+MRP.N,Millrose Propts,2025-01-21,JOIN,leavers_joiners
+MRP.N,Millrose Propts,2025-02-10,LEAVE,leavers_joiners
+MRSH.N,Marsh & McLennan Companies Inc,1994-12-31,JOIN,initial_snapshot_rollback
+MRVL.OQ,"Marvell Technology, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+MS.N,Morgan Stanley,1994-12-31,JOIN,initial_snapshot_rollback
+MS.N^F97,Morgan Stan Grp,1995-09-22,JOIN,leavers_joiners
+MS.N^F97,Morgan Stan Grp,1997-05-30,LEAVE,leavers_joiners
+MSCI.N,MSCI,2018-04-04,JOIN,leavers_joiners
+MSFT.OQ,Microsoft Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+MSI.N,Motorola Solutions Inc,1994-12-31,JOIN,initial_snapshot_rollback
+MST.N^H98,Mercantile Store,1994-12-31,JOIN,initial_snapshot_rollback
+MST.N^H98,Mercantile Store,1998-08-14,LEAVE,leavers_joiners
+MTB.N,M&T Bank,2004-02-27,JOIN,leavers_joiners
+MTCH.OQ,Match Grp,2021-09-20,JOIN,leavers_joiners
+MTD.N,Mettler-toledo,2016-09-06,JOIN,leavers_joiners
+MTG.N,MGIC Investment,1996-07-19,JOIN,leavers_joiners
+MTG.N,MGIC Investment,2008-10-31,LEAVE,leavers_joiners
+MTL.N^I99,Merctile Bancorp,1998-02-23,JOIN,leavers_joiners
+MTL.N^I99,Merctile Bancorp,1999-09-20,LEAVE,leavers_joiners
+MTW.N,Manitowoc Co,2007-11-16,JOIN,leavers_joiners
+MTW.N,Manitowoc Co,2009-09-01,LEAVE,leavers_joiners
+MU.OQ,"Micron Technology, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+MUR.N,Murphy Oil,2005-08-15,JOIN,leavers_joiners
+MUR.N,Murphy Oil,2017-07-26,LEAVE,leavers_joiners
+MWI.N^C04,Moore Wallace,1994-12-31,JOIN,initial_snapshot_rollback
+MWI.N^C04,Moore Wallace,1999-05-28,LEAVE,leavers_joiners
+MWV.N^G15,Westrock MWV,2002-01-30,JOIN,leavers_joiners
+MWV.N^G15,Westrock MWV,2015-07-02,LEAVE,leavers_joiners
+MWW.N^K16,Monster Wrldwd,2001-06-04,JOIN,leavers_joiners
+MWW.N^K16,Monster Wrldwd,2003-04-02,JOIN,leavers_joiners
+MWW.N^K16,Monster Wrldwd,2003-04-02,LEAVE,leavers_joiners
+MWW.N^K16,Monster Wrldwd,2011-12-19,LEAVE,leavers_joiners
+MXIM.OQ^H21,Maxim Integrated,2018-12-03,JOIN,leavers_joiners
+MXIM.OQ^H21,Maxim Integrated,2021-08-30,LEAVE,leavers_joiners
+MXIM.OQ^J07,Maxim Integrated,2000-05-10,JOIN,leavers_joiners
+MXIM.OQ^J07,Maxim Integrated,2007-09-27,LEAVE,leavers_joiners
+MXS.N^F95,Maxus Energy,1994-12-31,JOIN,initial_snapshot_rollback
+MXS.N^F95,Maxus Energy,1995-03-31,LEAVE,leavers_joiners
+MYG.N^D06,Whirlpool Intl,1994-12-31,JOIN,initial_snapshot_rollback
+MYG.N^D06,Whirlpool Intl,2006-04-03,LEAVE,leavers_joiners
+MZ.N^E08,MI 2009,1994-12-31,JOIN,initial_snapshot_rollback
+MZ.N^E08,MI 2009,2000-06-29,LEAVE,leavers_joiners
+N.N^K06,Inco,1994-12-31,JOIN,initial_snapshot_rollback
+N.N^K06,Inco,2002-07-22,LEAVE,leavers_joiners
+NAE.N^H97,Arkla,1994-12-31,JOIN,initial_snapshot_rollback
+NAE.N^H97,Arkla,1997-08-06,LEAVE,leavers_joiners
+NAV.N^B07,Navistar Intl,1994-12-31,JOIN,initial_snapshot_rollback
+NAV.N^B07,Navistar Intl,2006-12-20,LEAVE,leavers_joiners
+NAVI.OQ,Navient,2014-05-01,JOIN,leavers_joiners
+NAVI.OQ,Navient,2018-06-05,LEAVE,leavers_joiners
+NBL.OQ^J20,Noble Energy,2007-10-08,JOIN,leavers_joiners
+NBL.OQ^J20,Noble Energy,2020-10-12,LEAVE,leavers_joiners
+NBR.N,Nabors Inds,2000-10-18,JOIN,leavers_joiners
+NBR.N,Nabors Inds,2015-03-23,LEAVE,leavers_joiners
+NC.N,NACCO Industries,1994-12-31,JOIN,initial_snapshot_rollback
+NC.N,NACCO Industries,2000-06-05,LEAVE,leavers_joiners
+NCC.N^A09,National City,1994-12-31,JOIN,initial_snapshot_rollback
+NCC.N^A09,National City,2009-01-02,LEAVE,leavers_joiners
+NCE.N^H00,New Century Ener,1998-11-03,JOIN,leavers_joiners
+NCE.N^H00,New Century Ener,2000-08-21,LEAVE,leavers_joiners
+NCLH.N,Nrwn Crs Ln Hldg,2017-10-13,JOIN,leavers_joiners
+NDAQ.OQ,Nasdaq,2008-10-22,JOIN,leavers_joiners
+NDSN.OQ,Nordson,2022-02-15,JOIN,leavers_joiners
+NE.N^H20,Noble Corp,2001-01-16,JOIN,leavers_joiners
+NE.N^H20,Noble Corp,2009-03-27,LEAVE,leavers_joiners
+NE.N^H20,Noble Corp,2011-01-18,JOIN,leavers_joiners
+NE.N^H20,Noble Corp,2015-07-20,LEAVE,leavers_joiners
+NEC.N^F97,Natl Education,1994-12-31,JOIN,initial_snapshot_rollback
+NEC.N^F97,Natl Education,1995-02-24,LEAVE,leavers_joiners
+NEE.N,"NextEra Energy, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+NEM.N,Newmont Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+NFB.N^L06,North Fork Banc,2002-07-17,JOIN,leavers_joiners
+NFB.N^L06,North Fork Banc,2006-12-01,LEAVE,leavers_joiners
+NFLX.OQ,Netflix,2010-12-20,JOIN,leavers_joiners
+NFX.N^B19,Ovintiv Exp,2010-12-20,JOIN,leavers_joiners
+NFX.N^B19,Ovintiv Exp,2019-02-15,LEAVE,leavers_joiners
+NGH.N^L00,Nabisco Grp Hldg,1999-06-15,JOIN,leavers_joiners
+NGH.N^L00,Nabisco Grp Hldg,2000-12-12,LEAVE,leavers_joiners
+NGVT.N,Ingevity,2016-05-16,JOIN,leavers_joiners
+NGVT.N,Ingevity,2016-05-17,LEAVE,leavers_joiners
+NI.N,NiSource,2000-11-02,JOIN,leavers_joiners
+NKE.N,"NIKE, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+NKTR.OQ,Nektar,2018-03-19,JOIN,leavers_joiners
+NKTR.OQ,Nektar,2019-10-03,LEAVE,leavers_joiners
+NLC.N^L99,ChampionX.,1994-12-31,JOIN,initial_snapshot_rollback
+NLC.N^L99,ChampionX.,1999-08-02,LEAVE,leavers_joiners
+NLSN.N^J22,Nielsen Holdings,2013-07-09,JOIN,leavers_joiners
+NLSN.N^J22,Nielsen Holdings,2022-10-12,LEAVE,leavers_joiners
+NMK.N^A02,Niagara Mohwk Hl,1994-12-31,JOIN,initial_snapshot_rollback
+NMK.N^A02,Niagara Mohwk Hl,2002-02-01,LEAVE,leavers_joiners
+NOC.N,Northrop Grumman Corp,1994-12-31,JOIN,initial_snapshot_rollback
+NOV.N,Nov,2005-03-11,JOIN,leavers_joiners
+NOV.N,Nov,2021-09-20,LEAVE,leavers_joiners
+NOVL.OQ^D11,Micro Focus,1994-12-31,JOIN,initial_snapshot_rollback
+NOVL.OQ^D11,Micro Focus,2011-04-28,LEAVE,leavers_joiners
+NOW.N,ServiceNow,2019-11-21,JOIN,leavers_joiners
+NRG.N,NRG Energy,2010-01-29,JOIN,leavers_joiners
+NSC.N,Norfolk Southern Corp,1994-12-31,JOIN,initial_snapshot_rollback
+NSI.N^H03,Natl Serv Inds,1994-12-31,JOIN,initial_snapshot_rollback
+NSI.N^H03,Natl Serv Inds,2001-12-03,LEAVE,leavers_joiners
+NSM.N^I11,Natl Semiconduct,1994-12-31,JOIN,initial_snapshot_rollback
+NSM.N^I11,Natl Semiconduct,2011-09-26,LEAVE,leavers_joiners
+NT.N^A09,Nortel Networks,1994-12-31,JOIN,initial_snapshot_rollback
+NT.N^A09,Nortel Networks,2002-07-22,LEAVE,leavers_joiners
+NTAP.OQ,NetApp,1999-06-25,JOIN,leavers_joiners
+NTRS.OQ,Northern Trust,1998-01-29,JOIN,leavers_joiners
+NUE.N,Nucor Corp,1994-12-31,JOIN,initial_snapshot_rollback
+NVDA.OQ,NVIDIA,2001-11-30,JOIN,leavers_joiners
+NVLS.OQ^F12,Novellus Systems,2000-06-19,JOIN,leavers_joiners
+NVLS.OQ^F12,Novellus Systems,2012-06-05,LEAVE,leavers_joiners
+NVR.N,NVR,2019-09-26,JOIN,leavers_joiners
+NVT.N,nVent Electric,2018-05-01,JOIN,leavers_joiners
+NVT.N,nVent Electric,2018-05-02,LEAVE,leavers_joiners
+NWL.OQ,Newell Brands,1994-12-31,JOIN,initial_snapshot_rollback
+NWL.OQ,Newell Brands,2023-09-18,LEAVE,leavers_joiners
+NWS.OQ,News Corp,2015-09-21,JOIN,leavers_joiners
+NWSA.OQ,News Corp,2013-07-01,JOIN,leavers_joiners
+NXPI.OQ,NXP Semicondtrs,2021-03-22,JOIN,leavers_joiners
+NXTL.OQ^H05,Nextel Comms,1998-04-01,JOIN,leavers_joiners
+NXTL.OQ^H05,Nextel Comms,2005-08-15,LEAVE,leavers_joiners
+NYN.N^H97,Nynex,1994-12-31,JOIN,initial_snapshot_rollback
+NYN.N^H97,Nynex,1997-08-15,LEAVE,leavers_joiners
+NYT.N,New York Times,1994-12-31,JOIN,initial_snapshot_rollback
+NYT.N,New York Times,2010-12-20,LEAVE,leavers_joiners
+NYX.N^K13,NYSE Euronext,2007-10-25,JOIN,leavers_joiners
+NYX.N^K13,NYSE Euronext,2013-11-13,LEAVE,leavers_joiners
+O.N,Realty Income,2015-04-07,JOIN,leavers_joiners
+OAT.N^H01,Quaker Oats Co,1994-12-31,JOIN,initial_snapshot_rollback
+OAT.N^H01,Quaker Oats Co,2001-08-03,LEAVE,leavers_joiners
+ODFL.OQ,Old Dominion,2019-12-09,JOIN,leavers_joiners
+ODP.OQ^L25,ODP Group,1999-06-24,JOIN,leavers_joiners
+ODP.OQ^L25,ODP Group,2010-12-20,LEAVE,leavers_joiners
+OEC.N^K97,Ohio Edison,1994-12-31,JOIN,initial_snapshot_rollback
+OEC.N^K97,Ohio Edison,1997-11-07,LEAVE,leavers_joiners
+OG.N^C01,Reworld Waste,1994-12-31,JOIN,initial_snapshot_rollback
+OG.N^C01,Reworld Waste,1996-08-16,LEAVE,leavers_joiners
+OGN.N,Organon,2021-06-03,JOIN,leavers_joiners
+OGN.N,Organon,2023-10-18,LEAVE,leavers_joiners
+OI.N,"O-i Glass, Inc",1997-08-01,JOIN,leavers_joiners
+OI.N,"O-i Glass, Inc",2000-12-11,LEAVE,leavers_joiners
+OI.N,"O-i Glass, Inc",2009-01-02,JOIN,leavers_joiners
+OI.N,"O-i Glass, Inc",2016-12-02,LEAVE,leavers_joiners
+OK.N^D01,Old Kent Fin,1999-12-02,JOIN,leavers_joiners
+OK.N^D01,Old Kent Fin,2001-04-02,LEAVE,leavers_joiners
+OKE.N,"ONEOK, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+OKE.N,ONEOK,2001-08-30,LEAVE,leavers_joiners
+OKE.N,ONEOK,2010-03-15,JOIN,leavers_joiners
+OM.N^I97,Outboard Marine,1994-12-31,JOIN,initial_snapshot_rollback
+OM.N^I97,Outboard Marine,1996-10-01,LEAVE,leavers_joiners
+OMC.N,Omnicom Group,1997-12-24,JOIN,leavers_joiners
+OMX.N^K13,OfficeMax,1994-12-31,JOIN,initial_snapshot_rollback
+OMX.N^K13,OfficeMax,2008-06-23,LEAVE,leavers_joiners
+ON.OQ,ON Semiconductor,2022-06-21,JOIN,leavers_joiners
+ONE.N^G04,Bank One,1994-12-31,JOIN,initial_snapshot_rollback
+ONE.N^G04,Bank One,2004-07-01,LEAVE,leavers_joiners
+ONL.N,Orion Propts MD,2021-11-15,JOIN,leavers_joiners
+ONL.N,Orion Propts MD,2021-11-16,LEAVE,leavers_joiners
+ORCL.N,Oracle Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+ORLY.OQ,OReilly Auto,2009-03-27,JOIN,leavers_joiners
+ORX.N^B99,Oryx Energy,1994-12-31,JOIN,initial_snapshot_rollback
+ORX.N^B99,Oryx Energy,1999-03-01,LEAVE,leavers_joiners
+OTIS.N,Otis Worldwide,2020-04-03,JOIN,leavers_joiners
+OWC.N^L02,Owens Corning,1994-12-31,JOIN,initial_snapshot_rollback
+OWC.N^L02,Owens Corning,2000-10-02,LEAVE,leavers_joiners
+OXY.N,Occidental Petroleum Corp,1994-12-31,JOIN,initial_snapshot_rollback
+PAC.N^D97,Pac Telesis,1994-12-31,JOIN,initial_snapshot_rollback
+PAC.N^D97,Pac Telesis,1997-04-03,LEAVE,leavers_joiners
+PALM.OQ^G10,Palm,2000-07-28,JOIN,leavers_joiners
+PALM.OQ^G10,Palm,2002-08-14,LEAVE,leavers_joiners
+PANW.OQ,Palo Alto,2023-06-20,JOIN,leavers_joiners
+PAS.N^C10,PepsiAmerics,1994-12-31,JOIN,initial_snapshot_rollback
+PAS.N^C10,PepsiAmerics,1998-01-29,LEAVE,leavers_joiners
+PAYC.N,Paycom Software,2020-01-28,JOIN,leavers_joiners
+PAYX.OQ,Paychex,1998-10-01,JOIN,leavers_joiners
+PBCT.OQ^D22,Peoples Uni,2008-11-13,JOIN,leavers_joiners
+PBCT.OQ^D22,Peoples Uni,2022-04-04,LEAVE,leavers_joiners
+PBG.N^C10,Pepsi Bottling,2001-05-14,JOIN,leavers_joiners
+PBG.N^C10,Pepsi Bottling,2010-03-01,LEAVE,leavers_joiners
+PBI.N,Pitney Bowes,1994-12-31,JOIN,initial_snapshot_rollback
+PBI.N,Pitney Bowes,2017-03-01,LEAVE,leavers_joiners
+PBY.N^B16,Pep Boys - Manny,1994-12-31,JOIN,initial_snapshot_rollback
+PBY.N^B16,Pep Boys - Manny,2000-04-03,LEAVE,leavers_joiners
+PCAR.OQ,Paccar Inc,1994-12-31,JOIN,initial_snapshot_rollback
+PCG.N,PG&E Corp,1994-12-31,JOIN,initial_snapshot_rollback
+PCG.N,PG&E Us,2019-01-18,LEAVE,leavers_joiners
+PCG.N,PG&E Us,2022-10-03,JOIN,leavers_joiners
+PCH.OQ^B26,Potlatchdeltic,1994-12-31,JOIN,initial_snapshot_rollback
+PCH.OQ^B26,Potlatchdeltic,2001-07-09,LEAVE,leavers_joiners
+PCL.N^B16,Plum Creek Timb,2002-01-17,JOIN,leavers_joiners
+PCL.N^B16,Plum Creek Timb,2016-02-22,LEAVE,leavers_joiners
+PCP.N^B16,Precision Cast,2007-06-01,JOIN,leavers_joiners
+PCP.N^B16,Precision Cast,2016-02-01,LEAVE,leavers_joiners
+PCS.N^D04,Sprint PCS,1998-11-24,JOIN,leavers_joiners
+PCS.N^D04,Sprint PCS,2004-04-23,LEAVE,leavers_joiners
+PD.N^C07,Freeport-Mc,1994-12-31,JOIN,initial_snapshot_rollback
+PD.N^C07,Freeport-Mc,2007-03-20,LEAVE,leavers_joiners
+PDCO.OQ^D25,Patterson,2005-10-11,JOIN,leavers_joiners
+PDCO.OQ^D25,Patterson,2018-03-19,LEAVE,leavers_joiners
+PDG.N^C06,Placer Dome,1994-12-31,JOIN,initial_snapshot_rollback
+PDG.N^C06,Placer Dome,2002-07-22,LEAVE,leavers_joiners
+PEG.N,PSEG,2003-11-28,JOIN,leavers_joiners
+PEG.N,PSEG,2003-11-28,LEAVE,leavers_joiners
+PEL.N^F97,PanEnergy,1994-12-31,JOIN,initial_snapshot_rollback
+PEL.N^F97,PanEnergy,1997-06-18,LEAVE,leavers_joiners
+PENN.OQ,Penn Ent,2021-03-22,JOIN,leavers_joiners
+PENN.OQ,Penn Ent,2022-09-19,LEAVE,leavers_joiners
+PEP.OQ,PepsiCo Inc,1994-12-31,JOIN,initial_snapshot_rollback
+PET.N^F98,Pacific Enter,1994-12-31,JOIN,initial_snapshot_rollback
+PET.N^F98,Pacific Enter,1998-06-30,LEAVE,leavers_joiners
+PETM.OQ^C15,PetSmart,2012-10-05,JOIN,leavers_joiners
+PETM.OQ^C15,PetSmart,2015-03-12,LEAVE,leavers_joiners
+PFE.N,Pfizer Inc.,1994-12-31,JOIN,initial_snapshot_rollback
+PFG.OQ,Principal Fincl,2002-07-22,JOIN,leavers_joiners
+PG.N,The Procter & Gamble Company,1994-12-31,JOIN,initial_snapshot_rollback
+PGL.N^B07,Peoples US IL,1994-12-31,JOIN,initial_snapshot_rollback
+PGL.N^B07,Peoples US IL,2007-02-22,LEAVE,leavers_joiners
+PGN.N^G12,Prgres Enrgy,1994-12-31,JOIN,initial_snapshot_rollback
+PGN.N^G12,Prgres Enrgy,2012-07-02,LEAVE,leavers_joiners
+PGR.N,Progressive,1997-08-01,JOIN,leavers_joiners
+PH.N,Parker-Hannifin Corp,1994-12-31,JOIN,initial_snapshot_rollback
+PHA.N^D03,Pharmacia,1994-12-31,JOIN,initial_snapshot_rollback
+PHA.N^D03,Pharmacia,2003-04-16,LEAVE,leavers_joiners
+PHB.N^J99,Pioneer Hi Bred,1995-11-07,JOIN,leavers_joiners
+PHB.N^J99,Pioneer Hi Bred,1999-10-04,LEAVE,leavers_joiners
+PHIN.N,Phinia,2023-07-05,JOIN,leavers_joiners
+PHIN.N,Phinia,2023-07-06,LEAVE,leavers_joiners
+PHM.N,"PulteGroup, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+PKG.N,Packaging Corp,2017-07-26,JOIN,leavers_joiners
+PKN.N^E99,Applied Biosyst,1994-12-31,JOIN,initial_snapshot_rollback
+PKN.N^E99,Applied Biosyst,1999-05-06,LEAVE,leavers_joiners
+PLD.N,Prologis MD,2011-06-03,JOIN,leavers_joiners
+PLD.N^F11,Prologis MD,2003-07-17,JOIN,leavers_joiners
+PLD.N^F11,Prologis MD,2011-06-03,LEAVE,leavers_joiners
+PLL.N^H15,Pall,1994-12-31,JOIN,initial_snapshot_rollback
+PLL.N^H15,Pall,2015-08-31,LEAVE,leavers_joiners
+PLTR.OQ,Palantir Tech,2024-09-23,JOIN,leavers_joiners
+PM.N,Philip Morris,2008-03-31,JOIN,leavers_joiners
+PMCS.OQ^A16,Microchip Strg,2001-08-03,JOIN,leavers_joiners
+PMCS.OQ^A16,Microchip Strg,2007-07-02,LEAVE,leavers_joiners
+PMI.N^K99,Premark Intl,1994-12-31,JOIN,initial_snapshot_rollback
+PMI.N^K99,Premark Intl,1996-05-31,LEAVE,leavers_joiners
+PNC.N,"The PNC Financial Services Group, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+PNR.N,Pentair,2012-10-01,JOIN,leavers_joiners
+PNU.N^C00,Pharmacia Upjhn,1995-11-03,JOIN,leavers_joiners
+PNU.N^C00,Pharmacia Upjhn,2000-04-03,LEAVE,leavers_joiners
+PNW.N,Pinnacle West,1999-10-04,JOIN,leavers_joiners
+PODD.OQ,Insulet,2023-03-15,JOIN,leavers_joiners
+POM.N^C16,Pepco Hldg,2007-11-09,JOIN,leavers_joiners
+POM.N^C16,Pepco Hldg,2016-03-30,LEAVE,leavers_joiners
+POOL.OQ,Pool,2020-10-07,JOIN,leavers_joiners
+PPG.N,"PPG Industries, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+PPL.N,PPL,1995-11-27,JOIN,leavers_joiners
+PPLI.OQ,People,2006-12-01,JOIN,leavers_joiners
+PPLI.OQ,People,2008-08-21,LEAVE,leavers_joiners
+PPW.N^L99,PacifiCorp,1994-12-31,JOIN,initial_snapshot_rollback
+PPW.N^L99,PacifiCorp,1999-11-30,LEAVE,leavers_joiners
+PRD.N^J01,Primary PDC,1994-12-31,JOIN,initial_snapshot_rollback
+PRD.N^J01,Primary PDC,2000-12-12,LEAVE,leavers_joiners
+PRGO.N,Perrigo Company,2011-12-19,JOIN,leavers_joiners
+PRGO.N,Perrigo Company,2021-09-20,LEAVE,leavers_joiners
+PRSP.N^E21,Peraton Solns,2018-06-01,JOIN,leavers_joiners
+PRSP.N^E21,Peraton Solns,2018-06-04,LEAVE,leavers_joiners
+PRU.N,Prudential Finl,2002-07-22,JOIN,leavers_joiners
+PSA.N,Pub strg,2005-08-19,JOIN,leavers_joiners
+PSFT.OQ^A05,Peoplesoft,1998-10-02,JOIN,leavers_joiners
+PSFT.OQ^A05,Peoplesoft,2004-12-29,LEAVE,leavers_joiners
+PSKY.OQ,Paramount Skydance Corp,1994-12-31,JOIN,initial_snapshot_rollback
+PSKY.OQ,Paramount Skydan,2006-01-03,JOIN,leavers_joiners
+PSKY.OQ,Paramount Skydan,2006-01-03,LEAVE,leavers_joiners
+PSX.N,Phillips 66,2012-05-02,JOIN,leavers_joiners
+PT.N^E95,Pet,1994-12-31,JOIN,initial_snapshot_rollback
+PT.N^E95,Pet,1995-02-09,LEAVE,leavers_joiners
+PTC.OQ,Ptc Inc,1997-04-03,JOIN,leavers_joiners
+PTC.OQ,Ptc Inc,2007-01-03,LEAVE,leavers_joiners
+PTC.OQ,Ptc Inc,2021-04-20,JOIN,leavers_joiners
+PTV.N^K10,Pactiv,1999-11-05,JOIN,leavers_joiners
+PTV.N^K10,Pactiv,2010-11-17,LEAVE,leavers_joiners
+PVH.N,PVH,2013-02-14,JOIN,leavers_joiners
+PVH.N,PVH,2022-09-19,LEAVE,leavers_joiners
+PVN.N^F97,Commonwelth Gen,1994-12-31,JOIN,initial_snapshot_rollback
+PVN.N^F97,Commonwelth Gen,1997-06-10,LEAVE,leavers_joiners
+PVN.N^J05,Providian Finl,1997-06-10,JOIN,leavers_joiners
+PVN.N^J05,Providian Finl,2005-10-03,LEAVE,leavers_joiners
+PVT.N^F99,Unum Group,1998-08-31,JOIN,leavers_joiners
+PVT.N^F99,Unum Group,1999-06-30,LEAVE,leavers_joiners
+PWER.OQ^G13,Fimer,2000-10-23,JOIN,leavers_joiners
+PWER.OQ^G13,Fimer,2005-03-11,LEAVE,leavers_joiners
+PWJ.N^K00,Paine Webber,1999-06-04,JOIN,leavers_joiners
+PWJ.N^K00,Paine Webber,2000-11-06,LEAVE,leavers_joiners
+PWR.N,Quanta Services,2009-07-01,JOIN,leavers_joiners
+PXD.N^E24,Pioneer Natl Rsc,2008-09-24,JOIN,leavers_joiners
+PXD.N^E24,Pioneer Natl Rsc,2024-05-08,LEAVE,leavers_joiners
+PYPL.OQ,PayPal Hldg,2015-07-20,JOIN,leavers_joiners
+PZE.N^H99,PennzEnergy,1994-12-31,JOIN,initial_snapshot_rollback
+PZE.N^H99,PennzEnergy,1998-12-31,LEAVE,leavers_joiners
+PZS.N^L99,Cox Commns,1994-12-31,JOIN,initial_snapshot_rollback
+PZS.N^L99,Cox Commns,1996-01-22,LEAVE,leavers_joiners
+Q.N,Qnity Electronic,2025-11-03,JOIN,leavers_joiners
+Q.N^D11,Qwest Comms Intl,2000-07-06,JOIN,leavers_joiners
+Q.N^D11,Qwest Comms Intl,2011-04-01,LEAVE,leavers_joiners
+QCOM.OQ,Qualcomm,1999-07-22,JOIN,leavers_joiners
+QCP.N^G18,Quality Care,2016-11-01,JOIN,leavers_joiners
+QCP.N^G18,Quality Care,2016-11-02,LEAVE,leavers_joiners
+QEP.N^C21,QEP Resources,2010-07-01,JOIN,leavers_joiners
+QEP.N^C21,QEP Resources,2015-07-01,LEAVE,leavers_joiners
+QLGC.OQ^H16,QLogic,2000-12-12,JOIN,leavers_joiners
+QLGC.OQ^H16,QLogic,2011-01-18,LEAVE,leavers_joiners
+QRVO.OQ,Qorvo,2015-06-12,JOIN,leavers_joiners
+QRVO.OQ,Qorvo,2024-12-23,LEAVE,leavers_joiners
+QTRN.OQ^I03,Quintiles,1999-11-16,JOIN,leavers_joiners
+QTRN.OQ^I03,Quintiles,2003-09-26,LEAVE,leavers_joiners
+R.N,Ryder,1994-12-31,JOIN,initial_snapshot_rollback
+R.N,Ryder,2017-06-19,LEAVE,leavers_joiners
+RAD.N^J23,Rite Aid,1994-12-31,JOIN,initial_snapshot_rollback
+RAD.N^J23,Rite Aid,2000-07-27,LEAVE,leavers_joiners
+RAI.N^G17,Reynolds Amricn,2002-09-04,JOIN,leavers_joiners
+RAI.N^G17,Reynolds Amricn,2017-07-26,LEAVE,leavers_joiners
+RAL.N,Ralliant,2025-06-30,JOIN,leavers_joiners
+RAL.N,Ralliant,2025-07-01,LEAVE,leavers_joiners
+RAL.N^L01,Nestle Purina,1994-12-31,JOIN,initial_snapshot_rollback
+RAL.N^L01,Nestle Purina,2001-12-13,LEAVE,leavers_joiners
+RBD.N^C99,Rubbermaid,1994-12-31,JOIN,initial_snapshot_rollback
+RBD.N^C99,Rubbermaid,1999-03-25,LEAVE,leavers_joiners
+RBK.N^B06,Reebok Internati,1994-12-31,JOIN,initial_snapshot_rollback
+RBK.N^B06,Reebok Internati,2006-02-01,LEAVE,leavers_joiners
+RCL.N,Royal Carib Crus,2014-12-05,JOIN,leavers_joiners
+RDC.N^D19,Rowan,1994-12-31,JOIN,initial_snapshot_rollback
+RDC.N^D19,Rowan,2014-08-19,LEAVE,leavers_joiners
+REG.OQ,Regency Center,2017-03-02,JOIN,leavers_joiners
+REGN.OQ,Regeneron Pharms,2013-05-01,JOIN,leavers_joiners
+REZI.N,Resideo Tech,2018-10-29,JOIN,leavers_joiners
+REZI.N,Resideo Tech,2018-10-30,LEAVE,leavers_joiners
+RF.N,Regions Fincl,1998-08-28,JOIN,leavers_joiners
+RHI.N,Robert Half,2000-12-05,JOIN,leavers_joiners
+RHI.N,Robert Half,2024-06-24,LEAVE,leavers_joiners
+RHT.N^G19,Red Hat,2009-07-27,JOIN,leavers_joiners
+RHT.N^G19,Red Hat,2019-07-15,LEAVE,leavers_joiners
+RIG.N,Transocea,1999-12-31,JOIN,leavers_joiners
+RIG.N,Transocea,2008-12-19,LEAVE,leavers_joiners
+RIG.N,Transocea,2013-10-29,JOIN,leavers_joiners
+RIG.N,Transocea,2017-07-26,LEAVE,leavers_joiners
+RJF.N,Raymond James Fi,2017-03-20,JOIN,leavers_joiners
+RL.N,Ralph Lauren,2007-02-02,JOIN,leavers_joiners
+RLM.N^E00,Reynolds Metals,1994-12-31,JOIN,initial_snapshot_rollback
+RLM.N^E00,Reynolds Metals,2000-05-05,LEAVE,leavers_joiners
+RMD.N,Resmed,2017-07-26,JOIN,leavers_joiners
+RML.N^H06,Russell,1994-12-31,JOIN,initial_snapshot_rollback
+RML.N^H06,Russell,2000-12-12,LEAVE,leavers_joiners
+RNB.N^L99,RNYSC,1995-07-05,JOIN,leavers_joiners
+RNB.N^L99,RNYSC,2000-01-03,LEAVE,leavers_joiners
+ROH.N^D09,Rohm Haas,1994-12-31,JOIN,initial_snapshot_rollback
+ROH.N^D09,Rohm Haas,2009-04-02,LEAVE,leavers_joiners
+ROK.N,Rockwell Automat,1996-07-01,JOIN,leavers_joiners
+ROK.N,Rockwell Automat,1996-07-01,LEAVE,leavers_joiners
+ROL.N,Rollins,2018-10-01,JOIN,leavers_joiners
+ROP.OQ,Roper Tech,2009-12-23,JOIN,leavers_joiners
+ROST.OQ,Ross Stores,2009-12-21,JOIN,leavers_joiners
+RRC.N,Range Resource,2007-12-21,JOIN,leavers_joiners
+RRC.N,Range Resource,2018-06-18,LEAVE,leavers_joiners
+RRD.N^B22,RR Donnelley,1994-12-31,JOIN,initial_snapshot_rollback
+RRD.N^B22,RR Donnelley,2012-12-12,LEAVE,leavers_joiners
+RSG.N,Republic Servs,2008-12-05,JOIN,leavers_joiners
+RSH.N^B15,RS Legacy,1994-12-31,JOIN,initial_snapshot_rollback
+RSH.N^B15,RS Legacy,2011-07-01,LEAVE,leavers_joiners
+RTN.N^D20,Raytheon,1996-07-01,JOIN,leavers_joiners
+RTN.N^D20,Raytheon,2020-04-06,LEAVE,leavers_joiners
+RTN.N^L97,Raytheon,1994-12-31,JOIN,initial_snapshot_rollback
+RTN.N^L97,Raytheon,1996-07-01,LEAVE,leavers_joiners
+RTX.N,RTX Corp,1994-12-31,JOIN,initial_snapshot_rollback
+RVTY.N,"Revvity, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+RX.N^C10,Iqvia,1996-11-04,JOIN,leavers_joiners
+RX.N^C10,Iqvia,1998-07-01,JOIN,leavers_joiners
+RX.N^C10,Iqvia,1998-07-01,LEAVE,leavers_joiners
+RX.N^C10,Iqvia,2010-03-01,LEAVE,leavers_joiners
+RYAN.OQ^K06,Ryans Restaurant,1994-12-31,JOIN,initial_snapshot_rollback
+RYAN.OQ^K06,Ryans Restaurant,1996-12-31,LEAVE,leavers_joiners
+RYC.N^H99,Raychem,1994-12-31,JOIN,initial_snapshot_rollback
+RYC.N^H99,Raychem,1999-08-13,LEAVE,leavers_joiners
+RYI.N^J07,Ryerson,1994-12-31,JOIN,initial_snapshot_rollback
+RYI.N^J07,Ryerson,1998-07-01,LEAVE,leavers_joiners
+S.N^C05,Sears Roebuck,1994-12-31,JOIN,initial_snapshot_rollback
+S.N^C05,Sears Roebuck,2005-03-25,LEAVE,leavers_joiners
+S.N^G13,Sprint Commns DE,1994-12-31,JOIN,initial_snapshot_rollback
+S.N^G13,Sprint Commns DE,2013-07-09,LEAVE,leavers_joiners
+SAF.N^I08,Safeco,1994-12-31,JOIN,initial_snapshot_rollback
+SAF.N^I08,Safeco,2008-09-23,LEAVE,leavers_joiners
+SAI.N^L98,Corebridge Fincl,1997-07-16,JOIN,leavers_joiners
+SAI.N^L98,Corebridge Fincl,1999-01-04,LEAVE,leavers_joiners
+SANM.OQ,Sanmina,2000-06-21,JOIN,leavers_joiners
+SANM.OQ,Sanmina,2007-07-02,LEAVE,leavers_joiners
+SAPE.OQ^B15,Sapient,2000-05-05,JOIN,leavers_joiners
+SAPE.OQ^B15,Sapient,2002-05-13,LEAVE,leavers_joiners
+SB.N^K97,Citi Glb Market,1994-12-31,JOIN,initial_snapshot_rollback
+SB.N^K97,Citi Glb Market,1997-11-28,LEAVE,leavers_joiners
+SBAC.OQ,SBA Commns,2017-09-01,JOIN,leavers_joiners
+SBL.N^A07,Symbol Tech,2000-12-11,JOIN,leavers_joiners
+SBL.N^A07,Symbol Tech,2007-01-10,LEAVE,leavers_joiners
+SBNY.OQ^C23,Signature Bank,2021-12-20,JOIN,leavers_joiners
+SBNY.OQ^C23,Signature Bank,2023-03-15,LEAVE,leavers_joiners
+SBUX.OQ,Starbucks,2000-06-08,JOIN,leavers_joiners
+SCG.N^A19,SCANA,2009-01-02,JOIN,leavers_joiners
+SCG.N^A19,SCANA,2019-01-02,LEAVE,leavers_joiners
+SCHW.N,Charles Schwab,1997-05-30,JOIN,leavers_joiners
+SCI.N,Service corp,1994-12-31,JOIN,initial_snapshot_rollback
+SCI.N,Service corp,2000-03-16,LEAVE,leavers_joiners
+SDS.N^H05,Fis Cap Mrkt,2002-07-22,JOIN,leavers_joiners
+SDS.N^H05,Fis Cap Mrkt,2005-08-12,LEAVE,leavers_joiners
+SE.N^B17,Spectra Energy,2007-01-03,JOIN,leavers_joiners
+SE.N^B17,Spectra Energy,2017-02-27,LEAVE,leavers_joiners
+SEBL.OQ^B06,Siebel Systems,2000-05-05,JOIN,leavers_joiners
+SEBL.OQ^B06,Siebel Systems,2006-02-01,LEAVE,leavers_joiners
+SEDG.OQ,Solaredge Tech,2021-12-20,JOIN,leavers_joiners
+SEDG.OQ,Solaredge Tech,2023-12-18,LEAVE,leavers_joiners
+SEE.N^D26,Sealed Air,1998-04-01,JOIN,leavers_joiners
+SEE.N^D26,Sealed Air,2023-12-18,LEAVE,leavers_joiners
+SEG.N^K00,Veritas Soft,1996-08-16,JOIN,leavers_joiners
+SEG.N^K00,Veritas Soft,2000-11-22,LEAVE,leavers_joiners
+SFA.N^B06,Scient Atlanta,1994-12-31,JOIN,initial_snapshot_rollback
+SFA.N^B06,Scient Atlanta,2006-02-27,LEAVE,leavers_joiners
+SFS.N^H00,Devon SFS Oper,1994-12-31,JOIN,initial_snapshot_rollback
+SFS.N^H00,Devon SFS Oper,1997-07-25,LEAVE,leavers_joiners
+SFX.N^I95,Santa Fe Pac,1994-12-31,JOIN,initial_snapshot_rollback
+SFX.N^I95,Santa Fe Pac,1995-09-22,LEAVE,leavers_joiners
+SGI.N^K05,Graphics Prpty,1995-01-18,JOIN,leavers_joiners
+SGI.N^K05,Graphics Prpty,2000-06-21,LEAVE,leavers_joiners
+SGP.N^K09,Schering-Plough,1994-12-31,JOIN,initial_snapshot_rollback
+SGP.N^K09,Schering-Plough,2009-11-04,LEAVE,leavers_joiners
+SHEL.N,Shell,1994-12-31,JOIN,initial_snapshot_rollback
+SHEL.N,Shell,2002-07-22,LEAVE,leavers_joiners
+SHLD.OQ^J18,Sears,2005-03-25,JOIN,leavers_joiners
+SHLD.OQ^J18,Sears,2012-09-05,LEAVE,leavers_joiners
+SHN.N^G00,Sholand,1994-12-31,JOIN,initial_snapshot_rollback
+SHN.N^G00,Sholand,1996-12-31,LEAVE,leavers_joiners
+SHW.N,Sherwin-Williams Co,1994-12-31,JOIN,initial_snapshot_rollback
+SIAL.OQ^K15,Sigma Aldrich,1994-12-31,JOIN,initial_snapshot_rollback
+SIAL.OQ^K15,Sigma Aldrich,2015-11-19,LEAVE,leavers_joiners
+SIG.N,Signet,2015-07-29,JOIN,leavers_joiners
+SIG.N,Signet,2018-03-19,LEAVE,leavers_joiners
+SII.N^H10,Smith Intl,2006-10-02,JOIN,leavers_joiners
+SII.N^H10,Smith Intl,2010-08-27,LEAVE,leavers_joiners
+SITC.N,Site Centers,2007-03-23,JOIN,leavers_joiners
+SITC.N,Site Centers,2009-03-30,LEAVE,leavers_joiners
+SIVB.OQ^C23,SVB Fincl Grp,2018-03-19,JOIN,leavers_joiners
+SIVB.OQ^C23,SVB Fincl Grp,2023-03-15,LEAVE,leavers_joiners
+SJM.N,J.M. Smucker,2008-11-06,JOIN,leavers_joiners
+SK.N^E98,Sfty Kln,1994-12-31,JOIN,initial_snapshot_rollback
+SK.N^E98,Sfty Kln,1998-04-01,LEAVE,leavers_joiners
+SK.N^F00,Safety-Kleen Sys,1994-12-31,JOIN,initial_snapshot_rollback
+SK.N^F00,Safety-Kleen Sys,1995-04-03,LEAVE,leavers_joiners
+SKY.N,Champion Homes,1994-12-31,JOIN,initial_snapshot_rollback
+SKY.N,Champion Homes,1995-07-31,LEAVE,leavers_joiners
+SLB.N,SLB NV,1994-12-31,JOIN,initial_snapshot_rollback
+SLG.N,SL Green Realty,2015-03-23,JOIN,leavers_joiners
+SLG.N,SL Green Realty,2021-03-22,LEAVE,leavers_joiners
+SLM.OQ,SLM,1998-07-01,JOIN,leavers_joiners
+SLM.OQ,SLM,2014-05-01,LEAVE,leavers_joiners
+SLR.N^J07,Solectron,1998-12-31,JOIN,leavers_joiners
+SLR.N^J07,Solectron,2007-10-02,LEAVE,leavers_joiners
+SLVM.N,Sylvamo,2021-10-01,JOIN,leavers_joiners
+SLVM.N,Sylvamo,2021-10-04,LEAVE,leavers_joiners
+SMCI.OQ,Super Micro Comp,2024-03-18,JOIN,leavers_joiners
+SMI.N^I01,Springs Inds,1994-12-31,JOIN,initial_snapshot_rollback
+SMI.N^I01,Springs Inds,2000-12-12,LEAVE,leavers_joiners
+SMS.N^G00,Siemens Medical,1996-07-01,JOIN,leavers_joiners
+SMS.N^G00,Siemens Medical,2000-06-08,LEAVE,leavers_joiners
+SMS^G00,Siemens Medical,1994-12-31,JOIN,initial_snapshot_rollback
+SMS^G00,Siemens Medical,1996-07-01,LEAVE,leavers_joiners
+SNA.N,Snap-On Inc,1994-12-31,JOIN,initial_snapshot_rollback
+SNC.N^K95,Shawmut,1994-12-31,JOIN,initial_snapshot_rollback
+SNC.N^K95,Shawmut,1995-12-01,LEAVE,leavers_joiners
+SNDK.OQ,Sandisk,2025-02-24,JOIN,leavers_joiners
+SNDK.OQ,Sandisk,2025-02-25,LEAVE,leavers_joiners
+SNDK.OQ,Sandisk,2025-11-28,JOIN,leavers_joiners
+SNDK.OQ^E16,Sandsk,2006-04-20,JOIN,leavers_joiners
+SNDK.OQ^E16,Sandsk,2016-05-13,LEAVE,leavers_joiners
+SNI.OQ^C18,Scripps Networks,2008-07-01,JOIN,leavers_joiners
+SNI.OQ^C18,Scripps Networks,2018-03-07,LEAVE,leavers_joiners
+SNPS.OQ,Synopsys,2017-03-16,JOIN,leavers_joiners
+SNT.N^J99,Sonat,1994-12-31,JOIN,initial_snapshot_rollback
+SNT.N^J99,Sonat,1999-10-26,LEAVE,leavers_joiners
+SNV.N^A26,Synovus Fin,1997-11-28,JOIN,leavers_joiners
+SNV.N^A26,Synovus Fin,2008-01-02,LEAVE,leavers_joiners
+SO.N,Southern Co,1994-12-31,JOIN,initial_snapshot_rollback
+SOLS.OQ,Solstice Advance,2025-10-30,JOIN,leavers_joiners
+SOLS.OQ,Solstice Advance,2025-12-22,LEAVE,leavers_joiners
+SOLV.N,Solventum,2024-04-01,JOIN,leavers_joiners
+SOTR.OQ^K04,Southtrust,1999-03-01,JOIN,leavers_joiners
+SOTR.OQ^K04,Southtrust,2004-11-01,LEAVE,leavers_joiners
+SOV.N^A09,Santander Hldg,2004-07-01,JOIN,leavers_joiners
+SOV.N^A09,Santander Hldg,2009-01-30,LEAVE,leavers_joiners
+SPG.N,Simon Prop Grp,2002-06-26,JOIN,leavers_joiners
+SPGI.N,S&P Global Inc,1994-12-31,JOIN,initial_snapshot_rollback
+SPLS.OQ^I17,Staples,1998-10-07,JOIN,leavers_joiners
+SPLS.OQ^I17,Staples,2017-09-18,LEAVE,leavers_joiners
+SPP.N^L95,Kimberly-Clrk,1994-12-31,JOIN,initial_snapshot_rollback
+SPP.N^L95,Kimberly-Clrk,1995-12-13,LEAVE,leavers_joiners
+SPXC.N,SPX Tech,1994-12-31,JOIN,initial_snapshot_rollback
+SPXC.N,SPX Tech,1995-07-13,LEAVE,leavers_joiners
+SRCL.OQ^K24,Stericycle,2008-11-19,JOIN,leavers_joiners
+SRCL.OQ^K24,Stericycle,2018-12-03,LEAVE,leavers_joiners
+SRE.N,Sempra USA,1998-06-30,JOIN,leavers_joiners
+SRR.N^H07,Stride Rite,1994-12-31,JOIN,initial_snapshot_rollback
+SRR.N^H07,Stride Rite,1997-10-07,LEAVE,leavers_joiners
+SSP.OQ,E W Scripps,2005-12-20,JOIN,leavers_joiners
+SSP.OQ,E W Scripps,2008-07-01,LEAVE,leavers_joiners
+STE.N,STERIS,2019-12-23,JOIN,leavers_joiners
+STI.N^L19,SunTrust Banks,1994-12-31,JOIN,initial_snapshot_rollback
+STI.N^L19,SunTrust Banks,2019-12-09,LEAVE,leavers_joiners
+STJ.N^A17,St Jude Med,1994-12-31,JOIN,initial_snapshot_rollback
+STJ.N^A17,St Jude Med,2017-01-05,LEAVE,leavers_joiners
+STLD.OQ,Steel Dynamics,2022-12-22,JOIN,leavers_joiners
+STO.N^K98,Smurfit-Stone,1994-12-31,JOIN,initial_snapshot_rollback
+STO.N^K98,Smurfit-Stone,1998-11-18,LEAVE,leavers_joiners
+STR.N^I16,Enbridge EOG,2006-12-01,JOIN,leavers_joiners
+STR.N^I16,Enbridge EOG,2010-07-01,LEAVE,leavers_joiners
+STT.N,State Street,1997-08-15,JOIN,leavers_joiners
+STX.OQ,Seagate,2012-07-02,JOIN,leavers_joiners
+STZ.N,Constellation,2005-07-05,JOIN,leavers_joiners
+SUB.N^C01,Summit Bancorp,1998-01-27,JOIN,leavers_joiners
+SUB.N^C01,Summit Bancorp,2001-03-01,LEAVE,leavers_joiners
+SUN.N^J12,ETC Sunoco Hldg,1994-12-31,JOIN,initial_snapshot_rollback
+SUN.N^J12,ETC Sunoco Hldg,2012-10-05,LEAVE,leavers_joiners
+SUNE.N^D16,Sunedison Inc,2007-05-30,JOIN,leavers_joiners
+SUNE.N^D16,Sunedison Inc,2011-12-19,LEAVE,leavers_joiners
+SVU.N^J18,Supervalu,1994-12-31,JOIN,initial_snapshot_rollback
+SVU.N^J18,Supervalu,2012-05-01,LEAVE,leavers_joiners
+SW.N,Smurfit WestRock,2024-07-08,JOIN,leavers_joiners
+SWK.N,Stanley Black & Decker Inc,1994-12-31,JOIN,initial_snapshot_rollback
+SWKS.OQ,Skyworks Solutns,2015-03-12,JOIN,leavers_joiners
+SWN.N^J24,Swestn Energy,2008-06-06,JOIN,leavers_joiners
+SWN.N^J24,Swestn Energy,2017-04-04,LEAVE,leavers_joiners
+SWY.N^A15,Safeway US,1998-11-13,JOIN,leavers_joiners
+SWY.N^A15,Safeway US,2015-01-27,LEAVE,leavers_joiners
+SYF.N,Synchrony Fincl,2015-11-18,JOIN,leavers_joiners
+SYK.N,Stryker,2000-12-12,JOIN,leavers_joiners
+SYY.N,Sysco Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+T.N,AT&T Inc,1994-12-31,JOIN,initial_snapshot_rollback
+T.N^K05,At&T Corp,1994-12-31,JOIN,initial_snapshot_rollback
+T.N^K05,At&T Corp,2005-11-21,LEAVE,leavers_joiners
+TA.N^G99,Transamerica,1994-12-31,JOIN,initial_snapshot_rollback
+TA.N^G99,Transamerica,1999-07-22,LEAVE,leavers_joiners
+TAP.N,Molson Coors Beverage Co,1994-12-31,JOIN,initial_snapshot_rollback
+TAPb.N^D04,Travelers Propty,2002-08-21,JOIN,leavers_joiners
+TAPb.N^D04,Travelers Propty,2004-04-02,LEAVE,leavers_joiners
+TCOMA.O^C99,TCI Commun,1994-12-31,JOIN,initial_snapshot_rollback
+TCOMA.O^C99,TCI Commun,1999-03-10,LEAVE,leavers_joiners
+TDC.N,Teradata,2007-10-01,JOIN,leavers_joiners
+TDC.N,Teradata,2017-06-19,LEAVE,leavers_joiners
+TDG.N,TransDigm Group,2016-06-03,JOIN,leavers_joiners
+TDM.N^I97,Tandem,1994-12-31,JOIN,initial_snapshot_rollback
+TDM.N^I97,Tandem,1997-09-01,LEAVE,leavers_joiners
+TDY.N,Teledyne Tech,2020-06-22,JOIN,leavers_joiners
+TDY.N^H96,Teledyne,1994-12-31,JOIN,initial_snapshot_rollback
+TDY.N^H96,Teledyne,1996-08-16,LEAVE,leavers_joiners
+TE.N^G16,Teco Energy,2001-10-10,JOIN,leavers_joiners
+TE.N^G16,Teco Energy,2016-07-01,LEAVE,leavers_joiners
+TECH.OQ,Bio-Techne,2021-08-30,JOIN,leavers_joiners
+TEG.N^F15,Wec Acquisition,2007-02-22,JOIN,leavers_joiners
+TEG.N^F15,Wec Acquisition,2015-07-01,LEAVE,leavers_joiners
+TEK.N^K07,Tektronix,1994-12-31,JOIN,initial_snapshot_rollback
+TEK.N^K07,Tektronix,2007-11-16,LEAVE,leavers_joiners
+TEL.N,TE Connectity,2007-07-02,JOIN,leavers_joiners
+TEL.N,TE Connectity,2009-06-26,LEAVE,leavers_joiners
+TEL.N,TE Connectity,2011-10-17,JOIN,leavers_joiners
+TEN.N^K22,Tenneco,1994-12-31,JOIN,initial_snapshot_rollback
+TEN.N^K22,Tenneco,1999-11-05,LEAVE,leavers_joiners
+TER.OQ,Teradyne,1999-11-15,JOIN,leavers_joiners
+TER.OQ,Teradyne,2013-12-23,LEAVE,leavers_joiners
+TER.OQ,Teradyne,2020-09-21,JOIN,leavers_joiners
+TEX.N,Terex,2006-12-20,JOIN,leavers_joiners
+TEX.N,Terex,2008-11-06,LEAVE,leavers_joiners
+TFC.N,Truist Financial,1997-12-04,JOIN,leavers_joiners
+TFCF.OQ^C19,Tfcf,2015-09-21,JOIN,leavers_joiners
+TFCF.OQ^C19,Tfcf,2019-03-20,LEAVE,leavers_joiners
+TFCFA.OQ^C19,Tfcf,2004-12-20,JOIN,leavers_joiners
+TFCFA.OQ^C19,Tfcf,2019-03-20,LEAVE,leavers_joiners
+TFX.N,Teleflex,2019-01-18,JOIN,leavers_joiners
+TFX.N,Teleflex,2025-03-24,LEAVE,leavers_joiners
+TGNA.N^C26,Tegna,1994-12-31,JOIN,initial_snapshot_rollback
+TGNA.N^C26,Tegna,2017-06-02,LEAVE,leavers_joiners
+TGT.N,Target Corp,1994-12-31,JOIN,initial_snapshot_rollback
+THC.N,Tenet Healthcare,1994-12-31,JOIN,initial_snapshot_rollback
+THC.N,Tenet Healthcare,2016-04-18,LEAVE,leavers_joiners
+TIE.N^A13,Titanium Metals,2007-10-29,JOIN,leavers_joiners
+TIE.N^A13,Titanium Metals,2012-12-24,LEAVE,leavers_joiners
+TIF.N^A21,Tiffany,2000-06-21,JOIN,leavers_joiners
+TIF.N^A21,Tiffany,2021-01-07,LEAVE,leavers_joiners
+TIN.N^B12,Temple-Inland,1994-12-31,JOIN,initial_snapshot_rollback
+TIN.N^B12,Temple-Inland,2007-12-31,LEAVE,leavers_joiners
+TJX.N,"The TJX Companies, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+TKO.N,TKO Grp Hldgs,2025-03-24,JOIN,leavers_joiners
+TKR.N,Timken,1994-12-31,JOIN,initial_snapshot_rollback
+TKR.N,Timken,2001-08-07,LEAVE,leavers_joiners
+TLAB.OQ^L13,Infinera Optical,1995-07-03,JOIN,leavers_joiners
+TLAB.OQ^L13,Infinera Optical,2011-12-21,LEAVE,leavers_joiners
+TMC.N^F00,Times Mirror,1994-12-31,JOIN,initial_snapshot_rollback
+TMC.N^F00,Times Mirror,2000-06-13,LEAVE,leavers_joiners
+TMO.N,Thermo Fisher,1996-12-31,JOIN,leavers_joiners
+TMUS.OQ,T-Mobile US,2009-06-30,JOIN,leavers_joiners
+TMUS.OQ,T-Mobile US,2013-05-01,LEAVE,leavers_joiners
+TMUS.OQ,T-Mobile US,2019-07-15,JOIN,leavers_joiners
+TNB.N^E12,ABB Installation,1994-12-31,JOIN,initial_snapshot_rollback
+TNB.N^E12,ABB Installation,2004-08-03,LEAVE,leavers_joiners
+TNL.N,Travel + Leisure,2006-08-01,JOIN,leavers_joiners
+TNL.N,Travel + Leisure,2018-05-31,LEAVE,leavers_joiners
+TOS.N^I01,Tosco,1999-09-20,JOIN,leavers_joiners
+TOS.N^I01,Tosco,2001-09-18,LEAVE,leavers_joiners
+TOY.N^G05,Toys R US,1994-12-31,JOIN,initial_snapshot_rollback
+TOY.N^G05,Toys R US,2005-07-21,LEAVE,leavers_joiners
+TPL.N,TX Pac Lnd,2024-11-26,JOIN,leavers_joiners
+TPR.N,Tapestry,2004-08-31,JOIN,leavers_joiners
+TRB.N^L07,Tribune Media,1994-12-31,JOIN,initial_snapshot_rollback
+TRB.N^L07,Tribune Media,2007-12-21,LEAVE,leavers_joiners
+TRGP.N,Targa Res,2022-10-12,JOIN,leavers_joiners
+TRIP.OQ,Tripadvisor,2011-12-21,JOIN,leavers_joiners
+TRIP.OQ,Tripadvisor,2019-12-23,LEAVE,leavers_joiners
+TRMB.OQ,Trimble,2021-01-21,JOIN,leavers_joiners
+TROW.OQ,T Rowe Price Grp,1999-10-13,JOIN,leavers_joiners
+TRV.N,"The Travelers Companies, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+TRW.N^L02,Northrp Grm Spce,1994-12-31,JOIN,initial_snapshot_rollback
+TRW.N^L02,Northrp Grm Spce,2002-12-12,LEAVE,leavers_joiners
+TSCO.OQ,Tractor Supply,2014-01-24,JOIN,leavers_joiners
+TSG.N^D07,Sabre Hldgs,2000-03-16,JOIN,leavers_joiners
+TSG.N^D07,Sabre Hldgs,2007-04-02,LEAVE,leavers_joiners
+TSLA.OQ,Tesla,2020-12-21,JOIN,leavers_joiners
+TSN.N,Tyson Foods,2005-08-11,JOIN,leavers_joiners
+TSS.N^I19,TSYS,2008-01-02,JOIN,leavers_joiners
+TSS.N^I19,TSYS,2019-09-23,LEAVE,leavers_joiners
+TT.N,Trane Technologies PLC,1994-12-31,JOIN,initial_snapshot_rollback
+TT.N,Trane Tech,2009-07-01,LEAVE,leavers_joiners
+TT.N,Trane Tech,2010-11-17,JOIN,leavers_joiners
+TT.N^F08,Trane,2002-05-13,JOIN,leavers_joiners
+TT.N^F08,Trane,2008-06-06,LEAVE,leavers_joiners
+TTD.OQ,Trade Desk,2025-07-18,JOIN,leavers_joiners
+TTWO.OQ,Take-Two,2018-03-19,JOIN,leavers_joiners
+TUP.N^I24,Tupperware,1996-05-31,JOIN,leavers_joiners
+TUP.N^I24,Tupperware,2004-03-25,LEAVE,leavers_joiners
+TWC.N^E16,TWC,2009-03-30,JOIN,leavers_joiners
+TWC.N^E16,TWC,2016-05-18,LEAVE,leavers_joiners
+TWTR.N^J22,Twitter,2018-06-07,JOIN,leavers_joiners
+TWTR.N^J22,Twitter,2022-11-01,LEAVE,leavers_joiners
+TWX.N^A01,Historic TW,1994-12-31,JOIN,initial_snapshot_rollback
+TWX.N^A01,Historic TW,2001-01-16,LEAVE,leavers_joiners
+TWX.N^F18,Time Warner,1999-01-04,JOIN,leavers_joiners
+TWX.N^F18,Time Warner,2018-06-20,LEAVE,leavers_joiners
+TX.N^J01,Texaco,1994-12-31,JOIN,initial_snapshot_rollback
+TX.N^J01,Texaco,2001-10-10,LEAVE,leavers_joiners
+TXN.OQ,Texas Instruments Inc,1994-12-31,JOIN,initial_snapshot_rollback
+TXT.N,Textron Inc,1994-12-31,JOIN,initial_snapshot_rollback
+TXU.N^J07,Energy Future Hd,1994-12-31,JOIN,initial_snapshot_rollback
+TXU.N^J07,Energy Future Hd,2007-10-10,LEAVE,leavers_joiners
+TYL.N,Tyler Tech,2020-06-22,JOIN,leavers_joiners
+U.N^H02,US Airways Group,1994-12-31,JOIN,initial_snapshot_rollback
+U.N^H02,US Airways Group,2002-05-15,LEAVE,leavers_joiners
+UA.N,Under Armour,2016-04-08,JOIN,leavers_joiners
+UA.N,Under Armour,2022-06-21,LEAVE,leavers_joiners
+UAA.N,Under Armour,2014-05-01,JOIN,leavers_joiners
+UAA.N,Under Armour,2022-06-21,LEAVE,leavers_joiners
+UAL.OQ,United Arlns,2015-09-03,JOIN,leavers_joiners
+UBER.N,Uber,2023-12-18,JOIN,leavers_joiners
+UCC.N^D99,Union Camp,1994-12-31,JOIN,initial_snapshot_rollback
+UCC.N^D99,Union Camp,1999-05-03,LEAVE,leavers_joiners
+UCL.N^H05,Unocal,1994-12-31,JOIN,initial_snapshot_rollback
+UCL.N^H05,Unocal,2005-08-11,LEAVE,leavers_joiners
+UCM.N^J00,Unicom Corp,1994-12-31,JOIN,initial_snapshot_rollback
+UCM.N^J00,Unicom Corp,2000-10-23,LEAVE,leavers_joiners
+UDR.N,UDR,2016-03-07,JOIN,leavers_joiners
+UEP.N^L97,Union Electric,1994-12-31,JOIN,initial_snapshot_rollback
+UEP.N^L97,Union Electric,1998-01-02,LEAVE,leavers_joiners
+UHS.N,Universal Health,2014-09-22,JOIN,leavers_joiners
+UIS.N,Unisys,1994-12-31,JOIN,initial_snapshot_rollback
+UIS.N,Unisys,2008-11-11,LEAVE,leavers_joiners
+UK.N^B01,Union Carbide,1994-12-31,JOIN,initial_snapshot_rollback
+UK.N^B01,Union Carbide,2001-02-07,LEAVE,leavers_joiners
+ULTA.OQ,Ulta Beauty,2016-04-18,JOIN,leavers_joiners
+UMG.N^F00,Comcast MO Grp,1995-11-01,JOIN,leavers_joiners
+UMG.N^F00,Comcast MO Grp,2000-06-15,LEAVE,leavers_joiners
+UN.N^K20,Unilever,1994-12-31,JOIN,initial_snapshot_rollback
+UN.N^K20,Unilever,2002-07-22,LEAVE,leavers_joiners
+UNH.N,UnitedHealth Group Inc,1994-12-31,JOIN,initial_snapshot_rollback
+UNM.N,Unum Group,1994-12-31,JOIN,initial_snapshot_rollback
+UNM.N,Unum Group,2021-09-20,LEAVE,leavers_joiners
+UNP.N,Union Pacific Corporation,1994-12-31,JOIN,initial_snapshot_rollback
+UPC.N^G04,Union Planters,1998-10-01,JOIN,leavers_joiners
+UPC.N^G04,Union Planters,2004-07-01,LEAVE,leavers_joiners
+UPJ.N^K95,Pharmacia & Upjo,1994-12-31,JOIN,initial_snapshot_rollback
+UPJ.N^K95,Pharmacia & Upjo,1995-11-03,LEAVE,leavers_joiners
+UPR.N^G00,Anadarko Hldg,1996-10-16,JOIN,leavers_joiners
+UPR.N^G00,Anadarko Hldg,2000-07-17,LEAVE,leavers_joiners
+UPS.N,UPS,2002-07-22,JOIN,leavers_joiners
+URBN.OQ,Urban Outfitters,2010-02-08,JOIN,leavers_joiners
+URBN.OQ,Urban Outfitters,2017-03-20,LEAVE,leavers_joiners
+URI.N,United Rentals,2014-09-22,JOIN,leavers_joiners
+USB.N,US Bancorp,1995-10-23,JOIN,leavers_joiners
+USH.N^F97,USLIFE,1994-12-31,JOIN,initial_snapshot_rollback
+USH.N^F97,USLIFE,1997-06-17,LEAVE,leavers_joiners
+USHC.O^G96,Aetna Health MA,1994-12-31,JOIN,initial_snapshot_rollback
+USHC.O^G96,Aetna Health MA,1996-07-19,LEAVE,leavers_joiners
+USS.N^J98,US Surgical,1994-12-31,JOIN,initial_snapshot_rollback
+USS.N^J98,US Surgical,1998-10-02,LEAVE,leavers_joiners
+UST.N^A09,UST DE,1994-12-31,JOIN,initial_snapshot_rollback
+UST.N^A09,UST DE,2009-01-06,LEAVE,leavers_joiners
+UVN.N^C07,Univision Comm,2001-02-07,JOIN,leavers_joiners
+UVN.N^C07,Univision Comm,2007-03-29,LEAVE,leavers_joiners
+V.N,Visa,2009-12-21,JOIN,leavers_joiners
+VAL.N^H20,Valaris,2007-01-04,JOIN,leavers_joiners
+VAL.N^H20,Valaris,2009-12-23,LEAVE,leavers_joiners
+VAL.N^H20,Valaris,2012-07-31,JOIN,leavers_joiners
+VAL.N^H20,Valaris,2016-03-30,LEAVE,leavers_joiners
+VAR.N^D21,Varian Med Syst,2007-02-12,JOIN,leavers_joiners
+VAR.N^D21,Varian Med Syst,2021-04-20,LEAVE,leavers_joiners
+VAT.N^I96,Varity,1994-12-31,JOIN,initial_snapshot_rollback
+VAT.N^I96,Varity,1996-09-06,LEAVE,leavers_joiners
+VC.N^C09,Visteon,2000-06-29,JOIN,leavers_joiners
+VC.N^C09,Visteon,2006-01-03,LEAVE,leavers_joiners
+VEEV.N,Veeva Systems Inc.,1994-12-31,JOIN,initial_snapshot_rollback
+VFC.N,VF,1994-12-31,JOIN,initial_snapshot_rollback
+VFC.N,VF,2024-04-03,LEAVE,leavers_joiners
+VIAB.OQ^L19,Viacom,2006-01-03,JOIN,leavers_joiners
+VIAB.OQ^L19,Viacom,2019-12-05,LEAVE,leavers_joiners
+VIAV.OQ,Viavi Solutions,2000-07-27,JOIN,leavers_joiners
+VIAV.OQ,Viavi Solutions,2013-12-23,LEAVE,leavers_joiners
+VICI.N,VICI,2022-06-08,JOIN,leavers_joiners
+VLO.N,Valero Energy,2004-04-29,JOIN,leavers_joiners
+VLTO.N,Veralto,2023-10-02,JOIN,leavers_joiners
+VMC.N,Vulcan Matls,1999-07-01,JOIN,leavers_joiners
+VNO.N,Vornado Realty,2005-08-12,JOIN,leavers_joiners
+VNO.N,Vornado Realty,2023-01-05,LEAVE,leavers_joiners
+VNT.N,Vontier,2020-10-09,JOIN,leavers_joiners
+VNT.N,Vontier,2021-03-22,LEAVE,leavers_joiners
+VO.N^L00,Vivendi Exchang,1994-12-31,JOIN,initial_snapshot_rollback
+VO.N^L00,Vivendi Exchang,2000-12-11,LEAVE,leavers_joiners
+VREX.OQ,Varex Imaging,2017-01-30,JOIN,leavers_joiners
+VREX.OQ,Varex Imaging,2017-01-31,LEAVE,leavers_joiners
+VRSK.OQ,Verisk Analytics,2015-10-08,JOIN,leavers_joiners
+VRSN.OQ,VeriSign,2006-02-01,JOIN,leavers_joiners
+VRT.N,Vertiv Holdings Co,1994-12-31,JOIN,initial_snapshot_rollback
+VRTS.OQ^G05,Veritas Software,2000-04-03,JOIN,leavers_joiners
+VRTS.OQ^G05,Veritas Software,2005-07-05,LEAVE,leavers_joiners
+VRTX.OQ,Vertex Pharms,2013-09-23,JOIN,leavers_joiners
+VSM.N^J19,Versum Materials,2016-10-03,JOIN,leavers_joiners
+VSM.N^J19,Versum Materials,2016-10-04,LEAVE,leavers_joiners
+VST.N,Vistra Corp,2024-05-08,JOIN,leavers_joiners
+VSXY.N,Victoria's Secre,2021-08-03,JOIN,leavers_joiners
+VSXY.N,Victoria's Secre,2021-08-04,LEAVE,leavers_joiners
+VTR.N,Ventas,2009-03-04,JOIN,leavers_joiners
+VTRS.OQ,Viatris,2004-04-23,JOIN,leavers_joiners
+VTSS.OQ^F06,Microchip Commns,2000-12-12,JOIN,leavers_joiners
+VTSS.OQ^F06,Microchip Commns,2002-08-21,LEAVE,leavers_joiners
+VVI.N^G04,Pursuit,1994-12-31,JOIN,initial_snapshot_rollback
+VVI.N^G04,Pursuit,1996-08-16,LEAVE,leavers_joiners
+VYX.N,NCR Voyix,2000-01-04,JOIN,leavers_joiners
+VYX.N,NCR Voyix,2007-10-01,LEAVE,leavers_joiners
+VZ.N,Verizon Communications Inc,1994-12-31,JOIN,initial_snapshot_rollback
+WAB.N,Westinghouse Air,2019-02-27,JOIN,leavers_joiners
+WAI.N^H98,Western Atlas,1994-12-31,JOIN,initial_snapshot_rollback
+WAI.N^H98,Western Atlas,1998-08-10,LEAVE,leavers_joiners
+WAT.N,Waters,2002-01-02,JOIN,leavers_joiners
+WB.N^A09,Wachovia Corp,1994-12-31,JOIN,initial_snapshot_rollback
+WB.N^A09,Wachovia Corp,2009-01-02,LEAVE,leavers_joiners
+WB.N^H01,Wachovia,1994-12-31,JOIN,initial_snapshot_rollback
+WB.N^H01,Wachovia,2001-08-31,LEAVE,leavers_joiners
+WBA.OQ^H25,Walgreens Hldg,1994-12-31,JOIN,initial_snapshot_rollback
+WBA.OQ^H25,Walgreens Hldg,2025-08-28,LEAVE,leavers_joiners
+WBD.OQ,Warner Bros Dis,2010-03-01,JOIN,leavers_joiners
+WCG.N^A20,WellCare Health,2018-09-17,JOIN,leavers_joiners
+WCG.N^A20,WellCare Health,2020-01-28,LEAVE,leavers_joiners
+WCOEQ.OQ^G02,MCI,1996-04-01,JOIN,leavers_joiners
+WCOEQ.OQ^G02,MCI,2002-05-15,LEAVE,leavers_joiners
+WDAY.OQ,Workday,2024-12-23,JOIN,leavers_joiners
+WDC.OQ,Western Digital,2009-07-01,JOIN,leavers_joiners
+WEC.N,WEC Energy Group,2008-10-31,JOIN,leavers_joiners
+WELL.N,Welltower,2009-01-30,JOIN,leavers_joiners
+WEN.N^I08,Wendys Intl,1994-12-31,JOIN,initial_snapshot_rollback
+WEN.N^I08,Wendys Intl,2008-09-30,LEAVE,leavers_joiners
+WFC.N,Wells Fargo & Co,1994-12-31,JOIN,initial_snapshot_rollback
+WFC.N^K98,Wells Fargo,1994-12-31,JOIN,initial_snapshot_rollback
+WFC.N^K98,Wells Fargo,1998-11-02,LEAVE,leavers_joiners
+WFM.OQ^H17,Whole Foods,2006-01-03,JOIN,leavers_joiners
+WFM.OQ^H17,Whole Foods,2017-08-29,LEAVE,leavers_joiners
+WFT.N^E19,Weatherford,2005-07-21,JOIN,leavers_joiners
+WFT.N^E19,Weatherford,2009-02-26,LEAVE,leavers_joiners
+WHR.N,Whirlpool,1994-12-31,JOIN,initial_snapshot_rollback
+WHR.N,Whirlpool,2024-03-18,LEAVE,leavers_joiners
+WIN.N^B05,Winn-Dixie,1994-12-31,JOIN,initial_snapshot_rollback
+WIN.N^B05,Winn-Dixie,2004-12-03,LEAVE,leavers_joiners
+WIN.OQ^C19,Windstream Hldg,2006-07-18,JOIN,leavers_joiners
+WIN.OQ^C19,Windstream Hldg,2015-04-07,LEAVE,leavers_joiners
+WLA.N^F00,Warner Lambert,1994-12-31,JOIN,initial_snapshot_rollback
+WLA.N^F00,Warner Lambert,2000-06-26,LEAVE,leavers_joiners
+WLL.N^C02,Willamette,1995-08-18,JOIN,leavers_joiners
+WLL.N^C02,Willamette,2002-02-08,LEAVE,leavers_joiners
+WLP.N^L04,Wellpoint Health,1999-06-09,JOIN,leavers_joiners
+WLP.N^L04,Wellpoint Health,2004-12-01,LEAVE,leavers_joiners
+WM.N,Waste Mgmt,1998-07-16,JOIN,leavers_joiners
+WM.N^I08,WMI Holdings,1997-07-01,JOIN,leavers_joiners
+WM.N^I08,WMI Holdings,2008-09-29,LEAVE,leavers_joiners
+WMB.N,"The Williams Companies, Inc.",1994-12-31,JOIN,initial_snapshot_rollback
+WMT.OQ,Walmart Inc,1994-12-31,JOIN,initial_snapshot_rollback
+WMX.N^G98,Waste Mgmt Hldg,1994-12-31,JOIN,initial_snapshot_rollback
+WMX.N^G98,Waste Mgmt Hldg,1998-07-16,LEAVE,leavers_joiners
+WOR,Worthington Entp,1994-12-31,JOIN,initial_snapshot_rollback
+WOR,Worthington Entp,1999-03-22,LEAVE,leavers_joiners
+WOR.N,Worthington Entp,1999-03-22,JOIN,leavers_joiners
+WOR.N,Worthington Entp,2004-12-20,LEAVE,leavers_joiners
+WPX.N^A21,WPX Energy,2012-01-03,JOIN,leavers_joiners
+WPX.N^A21,WPX Energy,2014-03-24,LEAVE,leavers_joiners
+WRB.N,W. R. Berkley,2019-12-05,JOIN,leavers_joiners
+WRK.N^G24,WestRock Co,2015-07-02,JOIN,leavers_joiners
+WRK.N^G24,WestRock Co,2024-07-08,LEAVE,leavers_joiners
+WSM.N,Williams-Sonoma,2025-03-24,JOIN,leavers_joiners
+WST.N,West Pharm Svc,2020-05-22,JOIN,leavers_joiners
+WTW.OQ,Willis Towers,2016-01-05,JOIN,leavers_joiners
+WU.N,Western Union,2006-10-02,JOIN,leavers_joiners
+WU.N,Western Union,2021-12-20,LEAVE,leavers_joiners
+WWY.N^J08,WM Wrigley,1994-12-31,JOIN,initial_snapshot_rollback
+WWY.N^J08,WM Wrigley,2008-10-07,LEAVE,leavers_joiners
+WY.N,Weyerhaeuser Company,1994-12-31,JOIN,initial_snapshot_rollback
+WYE.N^J09,Wyeth,1994-12-31,JOIN,initial_snapshot_rollback
+WYE.N^J09,Wyeth,2009-10-16,LEAVE,leavers_joiners
+WYNN.OQ,Wynn Resorts,2008-11-14,JOIN,leavers_joiners
+X.N^F25,U. S. Steel,1994-12-31,JOIN,initial_snapshot_rollback
+X.N^F25,U. S. Steel,2014-07-02,LEAVE,leavers_joiners
+XEC.N^J21,Coterra,2014-06-23,JOIN,leavers_joiners
+XEC.N^J21,Coterra,2020-03-03,LEAVE,leavers_joiners
+XEL.OQ,Xcel Energy Inc,1994-12-31,JOIN,initial_snapshot_rollback
+XL.N^I18,XL Grp,2001-09-04,JOIN,leavers_joiners
+XL.N^I18,XL Grp,2018-09-17,LEAVE,leavers_joiners
+XLNX.OQ^B22,Xilinx,1999-11-08,JOIN,leavers_joiners
+XLNX.OQ^B22,Xilinx,2022-02-15,LEAVE,leavers_joiners
+XOM.N,Exxonmobil Holdings Corp,1994-12-31,JOIN,initial_snapshot_rollback
+XRAY.OQ,Dentsply Sirona,2008-11-14,JOIN,leavers_joiners
+XRAY.OQ,Dentsply Sirona,2024-04-03,LEAVE,leavers_joiners
+XRX.OQ,Xerox Hlngs,1994-12-31,JOIN,initial_snapshot_rollback
+XRX.OQ,Xerox Hlngs,2021-03-22,LEAVE,leavers_joiners
+XTO.N^F10,XTO Energy,2004-12-29,JOIN,leavers_joiners
+XTO.N^F10,XTO Energy,2010-06-28,LEAVE,leavers_joiners
+XYL.N,Xylm,2011-11-01,JOIN,leavers_joiners
+XYZ.N,Block,2025-07-23,JOIN,leavers_joiners
+YELL.OQ^H23,Yellow US,1994-12-31,JOIN,initial_snapshot_rollback
+YELL.OQ^H23,Yellow US,1996-11-04,LEAVE,leavers_joiners
+YNR.N^J00,Young & Rubicam,2000-01-06,JOIN,leavers_joiners
+YNR.N^J00,Young & Rubicam,2000-10-04,LEAVE,leavers_joiners
+YUM.N,Yum! Brands,1997-10-07,JOIN,leavers_joiners
+YUMC.N,Yum China Hldg,2016-11-01,JOIN,leavers_joiners
+YUMC.N,Yum China Hldg,2016-11-02,LEAVE,leavers_joiners
+ZBH.N,"Zimmer Biomet ,",2001-08-07,JOIN,leavers_joiners
+ZBRA.OQ,Zebra Tech,2019-12-23,JOIN,leavers_joiners
+ZE.N^E98,ZTAC,1994-12-31,JOIN,initial_snapshot_rollback
+ZE.N^E98,ZTAC,1995-11-08,LEAVE,leavers_joiners
+ZIMV.OQ^J25,ZimVie,2022-03-01,JOIN,leavers_joiners
+ZIMV.OQ^J25,ZimVie,2022-03-02,LEAVE,leavers_joiners
+ZION.OQ,Zions Bancorp,2001-06-25,JOIN,leavers_joiners
+ZION.OQ,Zions Bancorp,2024-03-18,LEAVE,leavers_joiners
+ZRN.N^F98,Zurn Industry,1994-12-31,JOIN,initial_snapshot_rollback
+ZRN.N^F98,Zurn Industry,1995-12-20,LEAVE,leavers_joiners
+ZTS.N,Zoetis,2013-06-24,JOIN,leavers_joiners
