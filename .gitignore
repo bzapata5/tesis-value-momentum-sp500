@@ -1,0 +1,18 @@
+# Datos de LSEG: no se publican (licencia)
+data/
+
+# Configuracion local y credenciales
+.env.local
+*.env
+secrets.toml
+lseg-data.config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Registros
+*.log
+log_*.txt

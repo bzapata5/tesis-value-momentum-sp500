@@ -1,0 +1,6 @@
+# Probado con Python 3.13
+pandas
+numpy
+matplotlib
+pillow
+lseg-data     # solo para los scripts que descargan datos de LSEG (requiere acceso a LSEG Workspace)
